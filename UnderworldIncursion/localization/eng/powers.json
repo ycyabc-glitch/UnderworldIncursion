@@ -1,0 +1,24 @@
+{
+  "UNDERWORLDINCURSION-UNDERWORLD_ARMOR_POWER.title": "Underworld Armor",
+  "UNDERWORLDINCURSION-UNDERWORLD_ARMOR_POWER.description": "[gold]Block[/gold] is not removed at the start of turn. Breaking all [gold]Block[/gold] immediately [gold]Stuns[/gold] this enemy.",
+  "UNDERWORLDINCURSION-UNDERWORLD_ARMOR_POWER.smartDescription": "This enemy's [gold]Block[/gold] does not expire at turn start. Breaking all of its [gold]Block[/gold] immediately [gold]Stuns[/gold] it.",
+
+  "UNDERWORLDINCURSION-LURK_POWER.title": "Lurk",
+  "UNDERWORLDINCURSION-LURK_POWER.description": "Halves the next attack damage received, then reduces by [blue]1[/blue].",
+  "UNDERWORLDINCURSION-LURK_POWER.smartDescription": "The next [blue]{Amount}[/blue] attack hit(s) deal half damage.",
+
+  "UNDERWORLDINCURSION-FURY_RAGE_POWER.title": "Rage",
+  "UNDERWORLDINCURSION-FURY_RAGE_POWER.description": "Whenever this enemy loses HP, gains [blue]1[/blue] Rage. At [blue]{Threshold}[/blue] Rage, uses [red]Blood Frenzy[/red] next turn and resets Rage.",
+  "UNDERWORLDINCURSION-FURY_RAGE_POWER.smartDescription": "Whenever this enemy loses HP, gains [blue]1[/blue] Rage. At [blue]{Threshold}[/blue] Rage, uses [red]Blood Frenzy[/red] next turn and resets Rage.",
+
+  "UNDERWORLDINCURSION-MURDERERS_MARK_POWER.title": "Murderer's Mark",
+  "UNDERWORLDINCURSION-MURDERERS_MARK_POWER.description": "At the end of your turn, take damage equal to stacks and increase stacks by [blue]{Increment}[/blue]. Deal at least [blue]{Threshold}[/blue] unblocked damage to Tisiphone in a single turn to cleanse. Doubles Tisiphone's [red]Execution[/red] damage.",
+  "UNDERWORLDINCURSION-MURDERERS_MARK_POWER.smartDescription": "At the end of your turn, take [red]{Amount}[/red] damage and increase stacks by [blue]{Increment}[/blue]. Deal at least [blue]{Threshold}[/blue] unblocked damage to Tisiphone in one turn to cleanse. Doubles Tisiphone's [red]Execution[/red] damage.",
+
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.title": "Extreme Measures",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.description": "The other two Fury sisters manifest as phantoms on Rounds [blue]3[/blue] and [blue]6[/blue] to launch one assist strike each.",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.smartDescription": "The other two Fury sisters manifest as phantoms on Rounds [blue]3[/blue] and [blue]6[/blue] to launch one assist strike each.",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.megaera": "Megaera's Phantom: \"Don't forget about me!\"",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.alecto": "Alecto's Phantom: \"Room for one more?!\"",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.tisiphone": "Tisiphone's Phantom: \"...Murderer...\""
+}

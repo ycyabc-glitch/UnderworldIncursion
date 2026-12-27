@@ -1,0 +1,16 @@
+{
+  "UNDERWORLDINCURSION-TARTARUS_SKIRMISH_WEAK.title": "塔尔塔罗斯前哨",
+  "UNDERWORLDINCURSION-TARTARUS_SKIRMISH_WEAK.loss": "{character}被一群吱吱作响的冥界骷髅头撞倒了。",
+
+  "UNDERWORLDINCURSION-TARTARUS_PATROL_NORMAL.title": "塔尔塔罗斯巡逻",
+  "UNDERWORLDINCURSION-TARTARUS_PATROL_NORMAL.loss": "{character}未能躲开恶魂打手的重锤。",
+
+  "UNDERWORLDINCURSION-DARK_ALLEY_AMBUSH_NORMAL.title": "暗巷伏击",
+  "UNDERWORLDINCURSION-DARK_ALLEY_AMBUSH_NORMAL.loss": "{character}在阴影中被恶魂刺客暗算。",
+
+  "UNDERWORLDINCURSION-ARMORED_THUG_ELITE.title": "装甲恶魂打手",
+  "UNDERWORLDINCURSION-ARMORED_THUG_ELITE.loss": "{character}没能击碎冥府的金色重甲。",
+
+  "UNDERWORLDINCURSION-FURIES_BOSS.title": "复仇三女神",
+  "UNDERWORLDINCURSION-FURIES_BOSS.loss": "{character}被复仇女神押回了冥河深处。"
+}

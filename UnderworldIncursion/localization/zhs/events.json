@@ -1,0 +1,41 @@
+{
+  "UNDERWORLDINCURSION-CHAOS_GATE.title": "混沌之门",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.description": "地面悄无声息地裂开了一道[purple]紫黑色的虚空裂隙[/purple]。\n一个古老、低沉而愉悦的声音从深处回荡而来：\n「[sine][purple]小东西，想做个交易吗？先承受一点小小的不便……作为回报，我会赠予你远超想象的恩赐。[/purple][/sine]」",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.ENTER_RIFT.title": "踏入裂隙",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.ENTER_RIFT.description": "失去[red]{HpLoss}[/red]点生命。从[blue]2[/blue]个随机[purple]混沌恩赐[/purple]中选择[blue]1[/blue]个。",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.LEAVE.title": "离开",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.LEAVE.description": "无事发生。",
+
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.description": "你纵身跃入无尽虚空。万千星尘与破碎的眼眸在黑暗中缓缓睁开，两道[purple]混沌之契[/purple]悬浮在你眼前——每一道都需要你熬过[blue]3[/blue]场战斗的诅咒，方可兑现奖赏。",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FOG.title": "迷雾之契",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FOG.description": "[red]诅咒（3场）[/red]：首回合少抽1张牌。\n[green]奖励[/green]：后续4次卡牌奖励各多1个选项。",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FURY.title": "狂战之契",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FURY.description": "[red]诅咒（3场）[/red]：敌人开局获得1点力量。\n[green]奖励[/green]：获得1件随机遗物。",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.BLOOD.title": "蚀血之契",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.BLOOD.description": "[red]诅咒（3场）[/red]：每回合开始失去1点生命。\n[green]奖励[/green]：最大生命+10。",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.GREED.title": "贪婪之契",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.GREED.description": "[red]诅咒（3场）[/red]：商店价格+25%。\n[green]奖励[/green]：获得150金币。",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.HAZE.title": "昏沉之契",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.HAZE.description": "[red]诅咒（3场）[/red]：战斗开始时往抽牌堆洗入1张眩晕。\n[green]奖励[/green]：升级3张随机卡牌。",
+
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.BOON_ACCEPTED.description": "「[purple]有趣的选择……祝你走得更远，小东西。[/purple]」\n虚空在你身后缓缓闭合，你回到了尖塔的走廊中。",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.LEAVE.description": "「[purple]哦？真是谨慎呢。下次再会吧。[/purple]」\n裂隙化作一缕紫烟消散在空气中。",
+
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.title": "西西弗斯与巨石",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.description": "一个满身尘土却笑得格外爽朗的男人正靠在一块[gold]巨大的圆石[/gold]旁歇脚。\n「哟，朋友！爬塔可真不容易啊。别客气，我这儿东西不多，但都可以拿去——对了，要和巨石打个招呼吗？」",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.HEAL.title": "接受治疗",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.HEAL.description": "回复[green]{Heal}[/green]点生命（最大生命的30%）。",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.GOLD.title": "接受金币",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.GOLD.description": "获得[gold]{Gold}[/gold]金币。",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.DARKNESS.title": "接受「黑暗」",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.DARKNESS.description": "选择[green]升级[/green]牌组中的[blue]1[/blue]张牌。",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.DARKNESS_LOCKED.title": "锁定",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.DARKNESS_LOCKED.description": "牌组中没有可升级的牌。",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.BOULDY.title": "和巨石打招呼",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.BOULDY.description": "获得遗物[gold]巨石的友谊[/gold]。",
+
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.HEAL.description": "西西弗斯把一袋温热的补给递给你。「好好保重，朋友！回头见！」",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.GOLD.description": "一捧叮当作响的冥币落入你的行囊。「这些我可花不着，你留着买点好东西吧！」",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.DARKNESS.description": "一缕温润的冥府黑暗融入你的卡牌，令它焕发出新的锋芒。",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.BOULDY.description": "你伸手拍了拍巨石。它沉默不语，但你莫名觉得……[gold]巨石相信你[/gold]。"
+}

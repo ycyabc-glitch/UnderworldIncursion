@@ -1,0 +1,16 @@
+{
+  "UNDERWORLDINCURSION-TARTARUS_SKIRMISH_WEAK.title": "Tartarus Skirmish",
+  "UNDERWORLDINCURSION-TARTARUS_SKIRMISH_WEAK.loss": "{character} was bowled over by chattering Underworld skulls.",
+
+  "UNDERWORLDINCURSION-TARTARUS_PATROL_NORMAL.title": "Tartarus Patrol",
+  "UNDERWORLDINCURSION-TARTARUS_PATROL_NORMAL.loss": "{character} failed to dodge a Wretched Thug's heavy slam.",
+
+  "UNDERWORLDINCURSION-DARK_ALLEY_AMBUSH_NORMAL.title": "Dark Alley Ambush",
+  "UNDERWORLDINCURSION-DARK_ALLEY_AMBUSH_NORMAL.loss": "{character} was ambushed from the shadows of Tartarus.",
+
+  "UNDERWORLDINCURSION-ARMORED_THUG_ELITE.title": "Armored Thug",
+  "UNDERWORLDINCURSION-ARMORED_THUG_ELITE.loss": "{character} could not shatter the golden Underworld armor.",
+
+  "UNDERWORLDINCURSION-FURIES_BOSS.title": "The Furies",
+  "UNDERWORLDINCURSION-FURIES_BOSS.loss": "{character} was dragged back into the River Styx by the Furies."
+}

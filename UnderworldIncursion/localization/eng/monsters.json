@@ -1,0 +1,47 @@
+{
+  "UNDERWORLDINCURSION-WRETCHED_THUG.name": "Wretched Thug",
+  "UNDERWORLDINCURSION-WRETCHED_THUG.moves.CHARGE_UP.title": "Wind Up",
+  "UNDERWORLDINCURSION-WRETCHED_THUG.moves.HEAVY_SLAM.title": "Heavy Slam",
+  "UNDERWORLDINCURSION-WRETCHED_THUG.moves.SWIPE.title": "Swipe",
+  "UNDERWORLDINCURSION-WRETCHED_THUG.banter.charge": "(Hefts its massive club...)",
+
+  "UNDERWORLDINCURSION-NUMBSKULL.name": "Numbskull",
+  "UNDERWORLDINCURSION-NUMBSKULL.moves.HEADBUTT.title": "Headbutt",
+
+  "UNDERWORLDINCURSION-WRETCHED_SNEAK.name": "Wretched Sneak",
+  "UNDERWORLDINCURSION-WRETCHED_SNEAK.moves.HIDE.title": "Lurk",
+  "UNDERWORLDINCURSION-WRETCHED_SNEAK.moves.BACKSTAB.title": "Backstab",
+
+  "UNDERWORLDINCURSION-WRETCHED_PEST.name": "Wretched Pest",
+  "UNDERWORLDINCURSION-WRETCHED_PEST.moves.NIBBLE.title": "Nibble",
+
+  "UNDERWORLDINCURSION-ARMORED_THUG.name": "Armored Thug",
+  "UNDERWORLDINCURSION-ARMORED_THUG.moves.CRUSHING_BLOW.title": "Crushing Blow",
+  "UNDERWORLDINCURSION-ARMORED_THUG.moves.SWEEP.title": "Sweep",
+  "UNDERWORLDINCURSION-ARMORED_THUG.moves.FORTIFY.title": "Fortify",
+
+  "UNDERWORLDINCURSION-MEGAERA.name": "Megaera",
+  "UNDERWORLDINCURSION-MEGAERA.moves.WHIP_LASH.title": "Whip Lash",
+  "UNDERWORLDINCURSION-MEGAERA.moves.WHIP_LASH_2.title": "Whip Lash",
+  "UNDERWORLDINCURSION-MEGAERA.moves.HELLFIRE.title": "Hellfire",
+  "UNDERWORLDINCURSION-MEGAERA.moves.GLARE.title": "Glare",
+  "UNDERWORLDINCURSION-MEGAERA.moves.PHASE_TWO_SUMMON.title": "Call of Tartarus",
+  "UNDERWORLDINCURSION-MEGAERA.banter.glare": "Did you really think you'd slip past me?",
+  "UNDERWORLDINCURSION-MEGAERA.banter.phase_two": "Enough... Come forth, dregs of Tartarus!",
+
+  "UNDERWORLDINCURSION-ALECTO.name": "Alecto",
+  "UNDERWORLDINCURSION-ALECTO.moves.LASH.title": "Lash",
+  "UNDERWORLDINCURSION-ALECTO.moves.ROAR.title": "Roar",
+  "UNDERWORLDINCURSION-ALECTO.moves.SWEEP.title": "Sweep",
+  "UNDERWORLDINCURSION-ALECTO.moves.BLOOD_FRENZY.title": "Blood Frenzy",
+  "UNDERWORLDINCURSION-ALECTO.banter.roar": "Hahaha! Hit me harder, redblood!",
+  "UNDERWORLDINCURSION-ALECTO.banter.enraged": "YES! Now I'm gonna tear you to shreds!!",
+  "UNDERWORLDINCURSION-ALECTO.banter.blood_frenzy": "BLEED FOR ME!!",
+
+  "UNDERWORLDINCURSION-TISIPHONE.name": "Tisiphone",
+  "UNDERWORLDINCURSION-TISIPHONE.moves.WHISPER.title": "Whisper",
+  "UNDERWORLDINCURSION-TISIPHONE.moves.HUNT.title": "Hunt",
+  "UNDERWORLDINCURSION-TISIPHONE.moves.EXECUTION.title": "Execution",
+  "UNDERWORLDINCURSION-TISIPHONE.banter.whisper": "...Murderer...",
+  "UNDERWORLDINCURSION-TISIPHONE.banter.execution": "MURDERER!!"
+}

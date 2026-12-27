@@ -1,0 +1,24 @@
+{
+  "UNDERWORLDINCURSION-UNDERWORLD_ARMOR_POWER.title": "冥府护甲",
+  "UNDERWORLDINCURSION-UNDERWORLD_ARMOR_POWER.description": "[gold]格挡[/gold]不会在回合开始时消失。当[gold]格挡[/gold]被完全击破时，立即陷入[gold]击晕[/gold]。",
+  "UNDERWORLDINCURSION-UNDERWORLD_ARMOR_POWER.smartDescription": "这名敌人的[gold]格挡[/gold]不会在回合开始时消失。当其[gold]格挡[/gold]被完全击破时，立即被[gold]击晕[/gold]。",
+
+  "UNDERWORLDINCURSION-LURK_POWER.title": "潜伏",
+  "UNDERWORLDINCURSION-LURK_POWER.description": "下一次受到的攻击伤害减半，触发后减少[blue]1[/blue]层。",
+  "UNDERWORLDINCURSION-LURK_POWER.smartDescription": "接下来[blue]{Amount}[/blue]次受到的攻击伤害减半。",
+
+  "UNDERWORLDINCURSION-FURY_RAGE_POWER.title": "怒火",
+  "UNDERWORLDINCURSION-FURY_RAGE_POWER.description": "每失去一次生命，获得[blue]1[/blue]层怒火。达到[blue]{Threshold}[/blue]层时，下回合必定施放[red]血怒[/red]并清空怒火。",
+  "UNDERWORLDINCURSION-FURY_RAGE_POWER.smartDescription": "每失去一次生命，获得[blue]1[/blue]层怒火。达到[blue]{Threshold}[/blue]层时，下回合必定施放[red]血怒[/red]并清空怒火。",
+
+  "UNDERWORLDINCURSION-MURDERERS_MARK_POWER.title": "谋杀印记",
+  "UNDERWORLDINCURSION-MURDERERS_MARK_POWER.description": "回合结束时受到等同于层数的伤害，并使层数+[blue]{Increment}[/blue]。单回合内对提西福涅造成至少[blue]{Threshold}[/blue]点未格挡伤害即可解除。持有此印记时，提西福涅的[red]断罪[/red]伤害翻倍。",
+  "UNDERWORLDINCURSION-MURDERERS_MARK_POWER.smartDescription": "回合结束时受到[red]{Amount}[/red]点伤害，并使层数+[blue]{Increment}[/blue]。单回合内对提西福涅造成至少[blue]{Threshold}[/blue]点未格挡伤害即可解除。持有此印记时，提西福涅的[red]断罪[/red]伤害翻倍。",
+
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.title": "极端手段",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.description": "另外两位复仇女神的虚影将在第[blue]3[/blue]和第[blue]6[/blue]回合各出手一次。",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.smartDescription": "另外两位复仇女神的虚影将在第[blue]3[/blue]和第[blue]6[/blue]回合各出手一次。",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.megaera": "墨纪拉虚影：「别把我忘了！」",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.alecto": "阿勒克托虚影：「我也来插一脚！」",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.tisiphone": "提西福涅虚影：「……杀人犯……」"
+}

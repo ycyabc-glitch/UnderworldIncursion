@@ -1,0 +1,7 @@
+{
+  "UNDERWORLDINCURSION.mod_title": "Underworld Incursion",
+  "UNDERWORLDINCURSION-UNDERWORLD_ONLY_MODE.title": "Act 1 Underworld Encounters Only",
+  "UNDERWORLDINCURSION-UNDERWORLD_ONLY_MODE.hover.desc": "When enabled, Act 1 (Overgrowth & Underdocks) normal, elite, and boss encounters are replaced exclusively with [purple]Underworld Incursion[/purple] fights.\nWhen disabled (default), they mix into vanilla pools.",
+  "UNDERWORLDINCURSION-ALWAYS_EXTREME_MEASURES.title": "Always Enable Furies \"Extreme Measures\"",
+  "UNDERWORLDINCURSION-ALWAYS_EXTREME_MEASURES.hover.desc": "When enabled, the other two Fury sisters always strike as phantoms on Rounds 3 and 6 regardless of Ascension level."
+}

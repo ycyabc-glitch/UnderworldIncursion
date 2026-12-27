@@ -1,0 +1,41 @@
+{
+  "UNDERWORLDINCURSION-CHAOS_GATE.title": "Chaos Gate",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.description": "A silent [purple]violet-black rift[/purple] splits open in the floor beneath you.\nAn ancient, resonant, mildly amused voice echoes from within:\n\"[sine][purple]Little mortal... care to strike a bargain? Endure a brief inconvenience, and I shall bestow a boon beyond your reckoning.[/purple][/sine]\"",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.ENTER_RIFT.title": "Enter the Rift",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.ENTER_RIFT.description": "Lose [red]{HpLoss}[/red] HP. Choose [blue]1[/blue] of [blue]2[/blue] random [purple]Chaos Boons[/purple].",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.LEAVE.title": "Leave",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.LEAVE.description": "Nothing happens.",
+
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.description": "You leap into the primordial void. Countless eyes of stardust open in the dark as two [purple]Chaos Pacts[/purple] drift before you—each demanding [blue]3[/blue] combats under a curse before its blessing manifests.",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FOG.title": "Pact of Fog",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FOG.description": "[red]Curse (3 combats)[/red]: Draw 1 fewer card on Turn 1.\n[green]Reward[/green]: Next 4 card rewards have +1 option.",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FURY.title": "Pact of Fury",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FURY.description": "[red]Curse (3 combats)[/red]: Enemies start combat with +1 Strength.\n[green]Reward[/green]: Obtain 1 random Relic.",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.BLOOD.title": "Pact of Blood",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.BLOOD.description": "[red]Curse (3 combats)[/red]: Lose 1 HP at the start of each turn.\n[green]Reward[/green]: Gain +10 Max HP.",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.GREED.title": "Pact of Greed",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.GREED.description": "[red]Curse (3 combats)[/red]: Shop prices +25%.\n[green]Reward[/green]: Gain 150 Gold.",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.HAZE.title": "Pact of Haze",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.HAZE.description": "[red]Curse (3 combats)[/red]: Start combat with 1 Dazed in your draw pile.\n[green]Reward[/green]: Upgrade 3 random cards.",
+
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.BOON_ACCEPTED.description": "\"[purple]An intriguing choice... Travel far, little one.[/purple]\"\nThe rift folds shut behind you, leaving you once more in the Spire.",
+  "UNDERWORLDINCURSION-CHAOS_GATE.pages.LEAVE.description": "\"[purple]Oh? How cautious. Perhaps another time.[/purple]\"\nThe rift dissolves into wisps of violet smoke.",
+
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.title": "Sisyphus & Bouldy",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.description": "A dust-covered yet remarkably cheerful man leans against a [gold]colossal boulder[/gold], catching his breath.\n\"Hey there, friend! Climbing this Spire looks just as tough as my hill. Don't be shy—take whatever helps! Oh, and care to say hello to Bouldy?\"",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.HEAL.title": "Accept Healing",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.HEAL.description": "Heal [green]{Heal}[/green] HP (30% of Max HP).",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.GOLD.title": "Accept Gold",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.GOLD.description": "Gain [gold]{Gold}[/gold] Gold.",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.DARKNESS.title": "Accept \"Darkness\"",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.DARKNESS.description": "[green]Upgrade[/green] [blue]1[/blue] card in your deck.",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.DARKNESS_LOCKED.title": "Locked",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.DARKNESS_LOCKED.description": "No upgradable cards in your deck.",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.BOULDY.title": "Greet Bouldy",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.BOULDY.description": "Obtain [gold]Bouldy's Friendship[/gold].",
+
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.HEAL.description": "Sisyphus hands you a warm parcel of rations. \"Take care of yourself out there, friend!\"",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.GOLD.description": "A jingling handful of Underworld obols lands in your pouch. \"No use to me here—go buy yourself something nice!\"",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.DARKNESS.description": "A gentle wisp of Underworld Darkness seeps into your card, sharpening its edge.",
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.BOULDY.description": "You give the boulder a friendly pat. It says nothing, yet somehow you feel... [gold]Bouldy believes in you[/gold]."
+}

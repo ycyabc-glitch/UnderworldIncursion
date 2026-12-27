@@ -1,0 +1,25 @@
+{
+  "UNDERWORLDINCURSION-BOULDYS_FRIENDSHIP.title": "Bouldy's Friendship",
+  "UNDERWORLDINCURSION-BOULDYS_FRIENDSHIP.description": "At the start of each combat, gain [blue]{Block}[/blue] [gold]Block[/gold].",
+  "UNDERWORLDINCURSION-BOULDYS_FRIENDSHIP.flavor": "You believe in Bouldy, and Bouldy believes in you.",
+
+  "UNDERWORLDINCURSION-CHAOS_PACT_FOG.title": "Chaos Pact: Fog",
+  "UNDERWORLDINCURSION-CHAOS_PACT_FOG.description": "For the next [blue]{Combats}[/blue] combats, draw [red]1[/red] fewer card on Turn 1. Afterwards, your next [blue]{RewardCount}[/blue] card rewards offer [green]1[/green] extra choice.",
+  "UNDERWORLDINCURSION-CHAOS_PACT_FOG.flavor": "\"Beyond the veil, more possibilities await.\"",
+
+  "UNDERWORLDINCURSION-CHAOS_PACT_FURY.title": "Chaos Pact: Fury",
+  "UNDERWORLDINCURSION-CHAOS_PACT_FURY.description": "For the next [blue]{Combats}[/blue] combats, enemies start combat with [red]1[/red] [gold]Strength[/gold]. Afterwards, obtain [green]1[/green] random Relic.",
+  "UNDERWORLDINCURSION-CHAOS_PACT_FURY.flavor": "\"Fiercer trials yield finer treasures.\"",
+
+  "UNDERWORLDINCURSION-CHAOS_PACT_BLOOD.title": "Chaos Pact: Blood",
+  "UNDERWORLDINCURSION-CHAOS_PACT_BLOOD.description": "For the next [blue]{Combats}[/blue] combats, lose [red]1[/red] HP at the start of each turn. Afterwards, gain [green]+{MaxHp}[/green] Max HP.",
+  "UNDERWORLDINCURSION-CHAOS_PACT_BLOOD.flavor": "\"A trifle of blood, traded for a sturdier vessel.\"",
+
+  "UNDERWORLDINCURSION-CHAOS_PACT_GREED.title": "Chaos Pact: Greed",
+  "UNDERWORLDINCURSION-CHAOS_PACT_GREED.description": "For the next [blue]{Combats}[/blue] combats, Merchant prices are [red]25%[/red] higher. Afterwards, gain [gold]{Gold}[/gold] Gold.",
+  "UNDERWORLDINCURSION-CHAOS_PACT_GREED.flavor": "\"Mortals are ever so fond of gleaming trinkets.\"",
+
+  "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.title": "Chaos Pact: Haze",
+  "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.description": "For the next [blue]{Combats}[/blue] combats, start combat with [red]1[/red] [gold]Dazed[/gold] shuffled into your draw pile. Afterwards, upgrade [green]{Upgrades}[/green] random cards.",
+  "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.flavor": "\"A fleeting fog precedes a sharper awakening.\""
+}

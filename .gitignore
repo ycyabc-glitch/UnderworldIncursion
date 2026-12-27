@@ -1,0 +1,23 @@
+# Godot 4+
+.godot/
+.nomedia
+
+# Build artifacts & game binaries (never commit game DLLs!)
+bin/
+obj/
+*.dll
+*.pdb
+*.pck
+
+# C# project cache & local settings
+Properties/
+packages/
+Directory.Build.props
+local.props
+
+# IDEs
+.vs/
+.idea/
+*.user
+*.sln.DotSettings.user
+.DS_Store

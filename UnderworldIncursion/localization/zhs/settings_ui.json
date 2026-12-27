@@ -1,0 +1,7 @@
+{
+  "UNDERWORLDINCURSION.mod_title": "冥府入侵 (Underworld Incursion)",
+  "UNDERWORLDINCURSION-UNDERWORLD_ONLY_MODE.title": "第一幕仅出现冥府遭遇",
+  "UNDERWORLDINCURSION-UNDERWORLD_ONLY_MODE.hover.desc": "开启后，第一幕（密林与暗港）的普通、精英和 Boss 遭遇将全部替换为[purple]冥府入侵[/purple]的内容。\n关闭时（默认）将与原版敌人混合出现。",
+  "UNDERWORLDINCURSION-ALWAYS_EXTREME_MEASURES.title": "始终启用复仇女神「极端手段」",
+  "UNDERWORLDINCURSION-ALWAYS_EXTREME_MEASURES.hover.desc": "开启后，即使未达到最高进阶，与[purple]复仇三女神[/purple]战斗时另外两位姐妹也会在第 3、6 回合以虚影助阵。"
+}
