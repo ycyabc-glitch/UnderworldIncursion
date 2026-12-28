@@ -16,8 +16,8 @@ using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.ValueProps;
 using UnderworldIncursion.Code.Cards;
-using UnderworldIncursion.Code.Config;
 using UnderworldIncursion.Code.Extensions;
+using UnderworldIncursion.Code.Helpers;
 using UnderworldIncursion.Code.Powers;
 
 namespace UnderworldIncursion.Code.Monsters.Bosses;
@@ -49,8 +49,7 @@ public sealed class BoneHydra : CustomMonsterModel
 
     private int RoarBlock => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 20, 16);
 
-    private static bool IsExtremeMeasuresEnabled =>
-        UnderworldConfig.AlwaysExtremeMeasures || RunManager.Instance.HasAscension(AscensionLevel.DoubleBoss);
+    private static bool IsExtremeMeasuresEnabled => PactHelper.IsExtremeMeasuresActive();
 
     private bool IsShelled => base.Creature.HasPower<HydraShellPower>();
 

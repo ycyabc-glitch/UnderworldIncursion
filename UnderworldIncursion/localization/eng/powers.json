@@ -48,5 +48,14 @@
   "UNDERWORLDINCURSION-CHAMPIONS_FURY_POWER.banter.asterius": "The King has fallen... Now it is just you and me.",
   "UNDERWORLDINCURSION-AEGIS_GUARD_POWER.title": "Aegis Guard",
   "UNDERWORLDINCURSION-AEGIS_GUARD_POWER.description": "If Theseus takes less than [blue]{Threshold}[/blue] unblocked damage during your turn, he gains [blue]{Block}[/blue] [gold]Block[/gold] at turn end.",
-  "UNDERWORLDINCURSION-AEGIS_GUARD_POWER.smartDescription": "If Theseus takes less than [blue]{Threshold}[/blue] unblocked damage during your turn, he gains [blue]{Block}[/blue] [gold]Block[/gold] at turn end."
+  "UNDERWORLDINCURSION-AEGIS_GUARD_POWER.smartDescription": "If Theseus takes less than [blue]{Threshold}[/blue] unblocked damage during your turn, he gains [blue]{Block}[/blue] [gold]Block[/gold] at turn end.",
+  "UNDERWORLDINCURSION-HADES_REBIRTH_POWER.title": "Lord of the Dead",
+  "UNDERWORLDINCURSION-HADES_REBIRTH_POWER.description": "When reduced to 0 HP, cleanses all Debuffs and rises into the next phase with a fresh HP bar.",
+  "UNDERWORLDINCURSION-HADES_REBIRTH_POWER.smartDescription": "When reduced to 0 HP, cleanses all Debuffs and enters the next phase ([blue]{Amount}[/blue] revives remaining).",
+  "UNDERWORLDINCURSION-BOILING_BLOOD_POWER.title": "Boiling Blood",
+  "UNDERWORLDINCURSION-BOILING_BLOOD_POWER.description": "Take [red]{DamageIncrease}%[/red] more damage from attacks (stacks independently with [gold]Vulnerable[/gold]). Decreases by [blue]1[/blue] each turn.",
+  "UNDERWORLDINCURSION-BOILING_BLOOD_POWER.smartDescription": "For the next [blue]{Amount}[/blue] turns, take [red]{DamageIncrease}%[/red] more damage from attacks.",
+  "UNDERWORLDINCURSION-URN_EXPLOSION_POWER.title": "Stygian Burst",
+  "UNDERWORLDINCURSION-URN_EXPLOSION_POWER.description": "On death, splashes [red]{Damage}[/red] damage to you.",
+  "UNDERWORLDINCURSION-URN_EXPLOSION_POWER.smartDescription": "On death, splashes [red]{Damage}[/red] damage to you."
 }

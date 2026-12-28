@@ -1,4 +1,4 @@
-# 美术资源规范书 / Art Asset Specification (v0.1 – v0.3)
+# 美术资源规范书 / Art Asset Specification (v0.1 – v1.0)
 
 本清单用于指导正式美术替换（可直接发给 Claude / GPT 或画师）。
 项目内已内置全套精确尺寸的占位图，**只要按相同文件名和尺寸覆盖对应 PNG，再重新导出 `.pck` 即可进游戏生效，无需改代码。**
@@ -136,9 +136,37 @@
 
 ---
 
-## 四、替换后调整立绘缩放/位置（可选）
+## 四、v1.0 冥王哈迪斯 & 刑罚契约
 
-如果换上正式立绘后觉得敌人站位偏高、偏低或尺寸偏大，直接编辑对应 `.tscn` 文件（如 `UnderworldIncursion/scenes/creature_visuals/theseus.tscn`）里的：
+### 4.1 终极 Boss 与召唤物立绘（透明背景，面朝左）
+
+| 文件路径（相对项目根目录） | 角色 | 推荐尺寸 | 主色与视觉关键词 |
+|---|---|---|---|
+| `UnderworldIncursion/images/monsters/lord_hades.png` | 冥王·哈迪斯（终极 Boss） | `1024 × 1024` | 巍峨黑红长袍与骷髅肩甲、燃焰月桂金冠与浓须、斜持红金双叉戟「吉加罗斯」 |
+| `UnderworldIncursion/images/monsters/hades_skull_bomb.png` | 冥火骷髅炸弹（召唤） | `512 × 512` | 黑曜石烈焰骷髅头，眼眶与裂纹渗出赤橙岩浆火光、拖着火尾 |
+| `UnderworldIncursion/images/monsters/stygian_urn.png` | 冥河魔瓮（召唤） | `512 × 512` | 龟裂的翠绿双耳古希腊魔瓮，瓮口涌出幽绿冥魂火焰 |
+
+### 4.2 能力、刑罚契约词条与 Boss UI 图标
+
+- **能力图标**（小 `64 × 64`：`images/powers/`，大 `256 × 256`：`images/powers/big/`）：
+  - `hades_rebirth_power.png`（冥王不屈：燃焰金冠骷髅 / 冥王徽记）
+  - `boiling_blood_power.png`（沸腾之血：灼热猩红菱形血石）
+  - `urn_explosion_power.png`（冥魂爆裂：碎裂迸发绿焰的魔瓮）
+- **刑罚契约词条图标**（`128 × 128`，透明背景，统一暗红八角契约火漆风格，存放于 `UnderworldIncursion/images/modifiers/`）：
+  - `extreme_measures_modifier.png`（极端手段：三叉王冠与双叉戟纹章）
+  - `hard_labor_modifier.png`（强硬劳工：交叉染血利刃）
+  - `tight_deadline_modifier.png`（紧迫时限：燃烧沙漏）
+  - `benefits_package_modifier.png`（福利保障：带角黄金精英头骨）
+  - `convenience_fee_modifier.png`（物价飞涨：涨价冥币与上扬红箭）
+- **冥王哈迪斯 Boss UI 图标**：
+  - `UnderworldIncursion/images/ui/hades_boss_icon.png` + `_outline.png`（`352 × 300`：冥王双叉戟与骷髅徽章）
+  - `UnderworldIncursion/images/ui/hades_boss.png` + `_outline.png`（`88 × 88`）
+
+---
+
+## 五、替换后调整立绘缩放/位置（可选）
+
+如果换上正式立绘后觉得敌人站位偏高、偏低或尺寸偏大，直接编辑对应 `.tscn` 文件（如 `UnderworldIncursion/scenes/creature_visuals/lord_hades.tscn`）里的：
 - `Visuals` 的 `scale` 和 `position`
 - `IntentPos`（敌人意图图标头顶位置）
 - `Bounds`（鼠标悬停判定框）

@@ -17,8 +17,8 @@ using MegaCrit.Sts2.Core.MonsterMoves.MonsterMoveStateMachine;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.ValueProps;
-using UnderworldIncursion.Code.Config;
 using UnderworldIncursion.Code.Extensions;
+using UnderworldIncursion.Code.Helpers;
 using UnderworldIncursion.Code.Powers;
 
 namespace UnderworldIncursion.Code.Monsters.Bosses;
@@ -65,8 +65,7 @@ public sealed class Theseus : CustomMonsterModel
 
     private int AthenaBlock => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 30, 25);
 
-    private static bool IsExtremeMeasuresEnabled =>
-        UnderworldConfig.AlwaysExtremeMeasures || RunManager.Instance.HasAscension(AscensionLevel.DoubleBoss);
+    private static bool IsExtremeMeasuresEnabled => PactHelper.IsExtremeMeasuresActive();
 
     private bool IsChariotIntact
     {

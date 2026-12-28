@@ -30,5 +30,7 @@
   "UNDERWORLDINCURSION-ASTERIUS_ELITE.title": "阿斯忒里俄斯",
   "UNDERWORLDINCURSION-ASTERIUS_ELITE.loss": "{character}被米诺陶洛斯的双面巨斧正面击倒。",
   "UNDERWORLDINCURSION-THESEUS_AND_ASTERIUS_BOSS.title": "忒修斯与阿斯忒里俄斯",
-  "UNDERWORLDINCURSION-THESEUS_AND_ASTERIUS_BOSS.loss": "{character}败在了极乐世界双子冠军的联手攻势之下。"
+  "UNDERWORLDINCURSION-THESEUS_AND_ASTERIUS_BOSS.loss": "{character}败在了极乐世界双子冠军的联手攻势之下。",
+  "UNDERWORLDINCURSION-HADES_BOSS.title": "冥王·哈迪斯",
+  "UNDERWORLDINCURSION-HADES_BOSS.loss": "{character}在风雪尽头倒在了[已编辑]的双叉戟下。"
 }

@@ -1,0 +1,12 @@
+{
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_MODIFIER.title": "刑罚契约：极端手段（热度 +2）",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_MODIFIER.description": "所有冥府 Boss 强制启用[red]极端手段[/red]形态（复仇女神姐妹助阵、勒妮 4 头终末阶段、忒修斯黄金战车、冥王哈迪斯 EM4 三阶段）。",
+  "UNDERWORLDINCURSION-HARD_LABOR_MODIFIER.title": "刑罚契约：强硬劳工（热度 +1）",
+  "UNDERWORLDINCURSION-HARD_LABOR_MODIFIER.description": "所有敌人的攻击伤害提高[red]20%[/red]。",
+  "UNDERWORLDINCURSION-TIGHT_DEADLINE_MODIFIER.title": "刑罚契约：紧迫时限（热度 +2）",
+  "UNDERWORLDINCURSION-TIGHT_DEADLINE_MODIFIER.description": "每场战斗从第[blue]9[/blue]回合起，你的回合开始时直接失去[red]5[/red]点生命。",
+  "UNDERWORLDINCURSION-BENEFITS_PACKAGE_MODIFIER.title": "刑罚契约：福利保障（热度 +2）",
+  "UNDERWORLDINCURSION-BENEFITS_PACKAGE_MODIFIER.description": "每名精英敌人在战斗开始时随机获得[blue]1[/blue]项冥府词条：[gold]20点冥府护甲[/gold]、[gold]+2力量[/gold]或[purple]2层潜伏[/purple]。",
+  "UNDERWORLDINCURSION-CONVENIENCE_FEE_MODIFIER.title": "刑罚契约：物价飞涨（热度 +1）",
+  "UNDERWORLDINCURSION-CONVENIENCE_FEE_MODIFIER.description": "商店中所有商品的价格上涨[red]30%[/red]。"
+}

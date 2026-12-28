@@ -8,17 +8,22 @@ namespace UnderworldIncursion.Code.Config;
 internal sealed class UnderworldConfig : SimpleModConfig
 {
     /// <summary>
-    /// When enabled, Act 1 (Overgrowth and Underdocks) only spawns encounters from Underworld Incursion.
-    /// When disabled (default), Underworld encounters are mixed into the vanilla Act 1 pools.
+    /// When enabled, Acts 1–3 only spawn encounters from Underworld Incursion.
+    /// When disabled (default), Underworld encounters are mixed into the vanilla pools.
     /// </summary>
     [ConfigHoverTip]
     public static bool UnderworldOnlyMode { get; set; } = false;
 
     /// <summary>
-    /// When enabled, the Furies boss encounter always activates "Extreme Measures" (the other two sisters
-    /// strike as phantoms on Rounds 3 and 6) regardless of Ascension level.
-    /// When disabled (default), Extreme Measures activates at maximum Ascension (DoubleBoss / A10).
+    /// When enabled, all Underworld Bosses always activate their Extreme Measures upgrades
+    /// regardless of Ascension level or Pact of Punishment modifiers.
     /// </summary>
     [ConfigHoverTip]
     public static bool AlwaysExtremeMeasures { get; set; } = false;
+
+    /// <summary>
+    /// When enabled, the Act 3 (Glory) Boss is guaranteed to be Lord Hades ([REDACTED]).
+    /// </summary>
+    [ConfigHoverTip]
+    public static bool GuaranteeLordHadesBoss { get; set; } = false;
 }

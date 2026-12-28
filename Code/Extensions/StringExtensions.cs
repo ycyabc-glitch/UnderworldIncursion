@@ -88,6 +88,18 @@ public static class StringExtensions
         return imageFileName.CardImagePath();
     }
 
+    public static string ModifierImagePath(this string imageFileName)
+    {
+        string path = $"{MainFile.ResPath}/images/modifiers/{imageFileName}";
+        if (ResourceLoader.Exists(path))
+        {
+            return path;
+        }
+
+        MainFile.Logger.Warn($"Could not find modifier icon at {path}, falling back to extreme_measures_modifier.png.");
+        return $"{MainFile.ResPath}/images/modifiers/extreme_measures_modifier.png";
+    }
+
     public static string UiPath(this string fileName)
     {
         return $"{MainFile.ResPath}/images/ui/{fileName}";

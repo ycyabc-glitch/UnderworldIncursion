@@ -48,5 +48,14 @@
   "UNDERWORLDINCURSION-CHAMPIONS_FURY_POWER.banter.asterius": "国王倒下了……现在，只剩你和我了。",
   "UNDERWORLDINCURSION-AEGIS_GUARD_POWER.title": "神盾护体",
   "UNDERWORLDINCURSION-AEGIS_GUARD_POWER.description": "若在玩家回合内受到的未格挡伤害不足[blue]{Threshold}[/blue]点，回合结束时获得[blue]{Block}[/blue]点[gold]格挡[/gold]。",
-  "UNDERWORLDINCURSION-AEGIS_GUARD_POWER.smartDescription": "若在玩家回合内受到的未格挡伤害不足[blue]{Threshold}[/blue]点，回合结束时获得[blue]{Block}[/blue]点[gold]格挡[/gold]。"
+  "UNDERWORLDINCURSION-AEGIS_GUARD_POWER.smartDescription": "若在玩家回合内受到的未格挡伤害不足[blue]{Threshold}[/blue]点，回合结束时获得[blue]{Block}[/blue]点[gold]格挡[/gold]。",
+  "UNDERWORLDINCURSION-HADES_REBIRTH_POWER.title": "冥王不屈",
+  "UNDERWORLDINCURSION-HADES_REBIRTH_POWER.description": "当生命归零时，净化全部减益并以全新的满额生命进入下一阶段。",
+  "UNDERWORLDINCURSION-HADES_REBIRTH_POWER.smartDescription": "当生命归零时，净化全部减益并进入下一阶段（剩余[blue]{Amount}[/blue]次复活）。",
+  "UNDERWORLDINCURSION-BOILING_BLOOD_POWER.title": "沸腾之血",
+  "UNDERWORLDINCURSION-BOILING_BLOOD_POWER.description": "受到的攻击伤害提高[red]{DamageIncrease}%[/red]（与[gold]易伤[/gold]独立叠加）。每回合结束减少[blue]1[/blue]层。",
+  "UNDERWORLDINCURSION-BOILING_BLOOD_POWER.smartDescription": "接下来[blue]{Amount}[/blue]回合内，受到的攻击伤害提高[red]{DamageIncrease}%[/red]。",
+  "UNDERWORLDINCURSION-URN_EXPLOSION_POWER.title": "冥魂爆裂",
+  "UNDERWORLDINCURSION-URN_EXPLOSION_POWER.description": "被击碎时，向玩家溅射[red]{Damage}[/red]点伤害。",
+  "UNDERWORLDINCURSION-URN_EXPLOSION_POWER.smartDescription": "被击碎时，向玩家溅射[red]{Damage}[/red]点伤害。"
 }

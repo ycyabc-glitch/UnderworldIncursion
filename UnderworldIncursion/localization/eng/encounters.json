@@ -30,5 +30,7 @@
   "UNDERWORLDINCURSION-ASTERIUS_ELITE.title": "Asterius, Bull of Minos",
   "UNDERWORLDINCURSION-ASTERIUS_ELITE.loss": "{character} was felled by the Minotaur's mighty labrys.",
   "UNDERWORLDINCURSION-THESEUS_AND_ASTERIUS_BOSS.title": "Theseus & Asterius",
-  "UNDERWORLDINCURSION-THESEUS_AND_ASTERIUS_BOSS.loss": "{character} fell before the Champions of Elysium."
+  "UNDERWORLDINCURSION-THESEUS_AND_ASTERIUS_BOSS.loss": "{character} fell before the Champions of Elysium.",
+  "UNDERWORLDINCURSION-HADES_BOSS.title": "Lord Hades",
+  "UNDERWORLDINCURSION-HADES_BOSS.loss": "{character} was sent back to the House of Hades by [REDACTED]."
 }

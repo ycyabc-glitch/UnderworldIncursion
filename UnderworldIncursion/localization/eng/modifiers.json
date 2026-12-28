@@ -1,0 +1,12 @@
+{
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_MODIFIER.title": "Pact: Extreme Measures (+2 Heat)",
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_MODIFIER.description": "All Underworld Bosses activate their [red]Extreme Measures[/red] upgrades (Furies phantom sisters, Lernie's 4-head finale, Theseus's Macedonian Chariot, and Lord Hades EM4 Phase 3).",
+  "UNDERWORLDINCURSION-HARD_LABOR_MODIFIER.title": "Pact: Hard Labor (+1 Heat)",
+  "UNDERWORLDINCURSION-HARD_LABOR_MODIFIER.description": "All enemies deal [red]20%[/red] increased attack damage.",
+  "UNDERWORLDINCURSION-TIGHT_DEADLINE_MODIFIER.title": "Pact: Tight Deadline (+2 Heat)",
+  "UNDERWORLDINCURSION-TIGHT_DEADLINE_MODIFIER.description": "Starting on Round [blue]9[/blue] of every combat, lose [red]5[/red] HP at the start of each of your turns.",
+  "UNDERWORLDINCURSION-BENEFITS_PACKAGE_MODIFIER.title": "Pact: Benefits Package (+2 Heat)",
+  "UNDERWORLDINCURSION-BENEFITS_PACKAGE_MODIFIER.description": "Every Elite enemy starts combat with [blue]1[/blue] random Underworld perk: [gold]20 Underworld Armor[/gold], +[gold]2 Strength[/gold], or [purple]2 Lurk[/purple].",
+  "UNDERWORLDINCURSION-CONVENIENCE_FEE_MODIFIER.title": "Pact: Convenience Fee (+1 Heat)",
+  "UNDERWORLDINCURSION-CONVENIENCE_FEE_MODIFIER.description": "All Merchant prices are increased by [red]30%[/red]."
+}

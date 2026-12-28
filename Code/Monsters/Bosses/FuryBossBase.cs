@@ -7,19 +7,18 @@ using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.Rooms;
 using MegaCrit.Sts2.Core.Runs;
-using UnderworldIncursion.Code.Config;
+using UnderworldIncursion.Code.Helpers;
 using UnderworldIncursion.Code.Powers;
 
 namespace UnderworldIncursion.Code.Monsters.Bosses;
 
 /// <summary>
 /// Shared base class for the three Fury sisters (Megaera, Alecto, Tisiphone).
-/// Applies Extreme Measures at maximum Ascension (or when enabled in Mod Config).
+/// Applies Extreme Measures via max Ascension, Mod Config, or the Pact of Punishment modifier.
 /// </summary>
 public abstract class FuryBossBase : CustomMonsterModel
 {
-    protected static bool IsExtremeMeasuresEnabled =>
-        UnderworldConfig.AlwaysExtremeMeasures || RunManager.Instance.HasAscension(AscensionLevel.DoubleBoss);
+    protected static bool IsExtremeMeasuresEnabled => PactHelper.IsExtremeMeasuresActive();
 
     public override async Task AfterAddedToRoom()
     {
