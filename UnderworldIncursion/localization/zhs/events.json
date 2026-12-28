@@ -37,5 +37,30 @@
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.HEAL.description": "西西弗斯把一袋温热的补给递给你。「好好保重，朋友！回头见！」",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.GOLD.description": "一捧叮当作响的冥币落入你的行囊。「这些我可花不着，你留着买点好东西吧！」",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.DARKNESS.description": "一缕温润的冥府黑暗融入你的卡牌，令它焕发出新的锋芒。",
-  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.BOULDY.description": "你伸手拍了拍巨石。它沉默不语，但你莫名觉得……[gold]巨石相信你[/gold]。"
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.BOULDY.description": "你伸手拍了拍巨石。它沉默不语，但你莫名觉得……[gold]巨石相信你[/gold]。",
+
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.title": "欧律狄刻的炖锅",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.description": "热浪滚滚的走廊拐角处，竟飘来一阵令人垂涎的[gold]炖菜香气[/gold]与轻快歌声。一位头上长满橡树叶的宁芙正兴高采烈地搅动着一口大锅。\n「嘿！你看起来饿坏了！快坐下来尝尝我的新菜谱吧——选一样！」",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.AMBROSIA_DELIGHT.title": "丰盛炖菜",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.AMBROSIA_DELIGHT.description": "最大生命[green]+{MaxHp}[/green]（同时回复等量生命）。",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.REFRESHING_NECTAR.title": "金叶沙拉",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.REFRESHING_NECTAR.description": "获得遗物[gold]金叶余香[/gold]（接下来3场战斗首回合+1能量且多抽1张牌）。",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.POM_PORRIDGE.title": "石榴蜜饯",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.POM_PORRIDGE.description": "随机[green]升级[/green][blue]{Upgrades}[/blue]张牌，并获得一张诅咒[red]眷恋[/red]。",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.AMBROSIA_DELIGHT.description": "热腾腾的炖菜下肚，你浑身充满了暖意。「哈哈，好吃吧！一路顺风，小家伙！」",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.REFRESHING_NECTAR.description": "清甜的金叶香气令你精神一振，仿佛每一步都轻盈了不少。",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.POM_PORRIDGE.description": "酸甜浓烈的石榴汁赋予了你强大的力量，但那段挥之不去的旋律也萦绕在你的脑海中……",
+
+  "UNDERWORLDINCURSION-CHARONS_STASH.title": "卡戎的钱袋",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.description": "幽暗的岸边停着一艘无人看管的冥河渡船。船头明晃晃地摆着一只[gold]鼓鼓囊囊的冥币钱袋[/gold]，旁边斜插着一根泛着[purple]诡异紫光[/purple]的船桨……",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.BORROW_STASH.title": "「借走」钱袋",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.BORROW_STASH.description": "获得[gold]{StealGold}[/gold]金币，并[red]立即迎战冥河船夫·卡戎[/red]！战胜可获遗物[gold]卡戎的会员卡[/gold]。",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.PAY_FERRY.title": "付费渡河",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.PAY_FERRY.description": "支付[red]{FerryCost}[/red]金币，从牌组中[green]移除[/green][blue]1[/blue]张牌。",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.PAY_FERRY_LOCKED.title": "锁定",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.PAY_FERRY_LOCKED.description": "需要至少{FerryCost}金币及可移除的卡牌。",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.LEAVE.title": "礼貌离开",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.LEAVE.description": "无事发生。",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.PAY_FERRY.description": "你把渡资整齐地放在船头。迷雾中传来一声满意的低吟，你卸下了牌组中多余的负担。",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.LEAVE.description": "明智的决定。你悄悄退开了冥河岸边。"
 }

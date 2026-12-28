@@ -21,5 +21,13 @@
 
   "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.title": "混沌之契：昏沉",
   "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.description": "接下来[blue]{Combats}[/blue]场战斗开始时，往抽牌堆洗入[red]1[/red]张[gold]眩晕[/gold]。完成后，随机升级[green]{Upgrades}[/green]张卡牌。",
-  "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.flavor": "「短暂的迷惘，是为了更清晰的觉醒。」"
+  "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.flavor": "「短暂的迷惘，是为了更清晰的觉醒。」",
+
+  "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.title": "卡戎的会员卡",
+  "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.description": "商店中所有商品的价格永久降低[green]{Discount}%[/green]。",
+  "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.flavor": "「能从冥河船夫的桨下全身而退，你值得这份尊贵折扣。」",
+
+  "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.title": "金叶余香",
+  "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.description": "接下来[blue]{Combats}[/blue]场战斗中，你的第[blue]1[/blue]回合额外获得[green]1[/green]点能量并多抽[green]1[/green]张牌。",
+  "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.flavor": "欧律狄刻的招牌沙拉，带着阿斯福德罕见的清新气息。"
 }

@@ -20,5 +20,29 @@
   "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.smartDescription": "The other two Fury sisters manifest as phantoms on Rounds [blue]3[/blue] and [blue]6[/blue] to launch one assist strike each.",
   "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.megaera": "Megaera's Phantom: \"Don't forget about me!\"",
   "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.alecto": "Alecto's Phantom: \"Room for one more?!\"",
-  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.tisiphone": "Tisiphone's Phantom: \"...Murderer...\""
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.tisiphone": "Tisiphone's Phantom: \"...Murderer...\"",
+
+  "UNDERWORLDINCURSION-HYDRA_SHELL_POWER.title": "Impervious Shell",
+  "UNDERWORLDINCURSION-HYDRA_SHELL_POWER.description": "Immune to all damage while any Hydra Head is alive. Defeating all Hydra Heads shatters the shell, [gold]Stuns[/gold] Lernie for 1 turn, and grants [blue]2[/blue] [gold]Strength[/gold].",
+  "UNDERWORLDINCURSION-HYDRA_SHELL_POWER.smartDescription": "Immune to all damage while any Hydra Head is alive. Defeating all Hydra Heads shatters the shell, [gold]Stuns[/gold] Lernie for 1 turn, and grants [blue]2[/blue] [gold]Strength[/gold].",
+
+  "UNDERWORLDINCURSION-FERRYMANS_TOLL_POWER.title": "Ferryman's Toll",
+  "UNDERWORLDINCURSION-FERRYMANS_TOLL_POWER.description": "Charon starts combat with +[blue]1[/blue] [gold]Strength[/gold] per [gold]{GoldStep}[/gold] Gold you carry (up to +[blue]{MaxBonus}[/blue]).",
+  "UNDERWORLDINCURSION-FERRYMANS_TOLL_POWER.smartDescription": "Charon gained +[blue]{Amount}[/blue] [gold]Strength[/gold] from your Gold hoard (+1 per {GoldStep} Gold, max +{MaxBonus}).",
+
+  "UNDERWORLDINCURSION-HYDRA_MAGMA_HEAD_POWER.title": "Magma Aspect",
+  "UNDERWORLDINCURSION-HYDRA_MAGMA_HEAD_POWER.description": "Whenever Lernie executes a main attack move, shuffles [blue]1[/blue] extra [red]Magma[/red] into your discard pile.",
+  "UNDERWORLDINCURSION-HYDRA_MAGMA_HEAD_POWER.smartDescription": "Whenever Lernie executes a main attack move, shuffles [blue]1[/blue] extra [red]Magma[/red] into your discard pile.",
+
+  "UNDERWORLDINCURSION-HYDRA_VENOM_HEAD_POWER.title": "Venom Aspect",
+  "UNDERWORLDINCURSION-HYDRA_VENOM_HEAD_POWER.description": "Whenever Lernie executes a main attack move, applies [blue]1[/blue] [gold]Weak[/gold].",
+  "UNDERWORLDINCURSION-HYDRA_VENOM_HEAD_POWER.smartDescription": "Whenever Lernie executes a main attack move, applies [blue]1[/blue] [gold]Weak[/gold].",
+
+  "UNDERWORLDINCURSION-HYDRA_WAVE_HEAD_POWER.title": "Wave Aspect",
+  "UNDERWORLDINCURSION-HYDRA_WAVE_HEAD_POWER.description": "At the end of every even round, Lernie gains [blue]{Block}[/blue] [gold]Block[/gold].",
+  "UNDERWORLDINCURSION-HYDRA_WAVE_HEAD_POWER.smartDescription": "At the end of every even round, Lernie gains [blue]{Block}[/blue] [gold]Block[/gold].",
+
+  "UNDERWORLDINCURSION-HYDRA_FURY_HEAD_POWER.title": "Fury Aspect",
+  "UNDERWORLDINCURSION-HYDRA_FURY_HEAD_POWER.description": "Lernie starts combat with +[blue]2[/blue] [gold]Strength[/gold].",
+  "UNDERWORLDINCURSION-HYDRA_FURY_HEAD_POWER.smartDescription": "Lernie starts combat with +[blue]2[/blue] [gold]Strength[/gold]."
 }

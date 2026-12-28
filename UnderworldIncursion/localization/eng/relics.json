@@ -21,5 +21,13 @@
 
   "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.title": "Chaos Pact: Haze",
   "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.description": "For the next [blue]{Combats}[/blue] combats, start combat with [red]1[/red] [gold]Dazed[/gold] shuffled into your draw pile. Afterwards, upgrade [green]{Upgrades}[/green] random cards.",
-  "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.flavor": "\"A fleeting fog precedes a sharper awakening.\""
+  "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.flavor": "\"A fleeting fog precedes a sharper awakening.\"",
+
+  "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.title": "Charon's Loyalty Card",
+  "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.description": "All Merchant prices are permanently reduced by [green]{Discount}%[/green].",
+  "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.flavor": "\"Survive the Boatman's oar, and earn his finest discount.\"",
+
+  "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.title": "Golden Leaf Aroma",
+  "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.description": "For the next [blue]{Combats}[/blue] combats, gain [green]1[/green] Energy and draw [green]1[/green] extra card on Turn 1.",
+  "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.flavor": "Eurydice's signature salad, carrying a rare breeze through Asphodel."
 }

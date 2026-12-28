@@ -1,4 +1,4 @@
-# 美术资源规范书 / Art Asset Specification (v0.1)
+# 美术资源规范书 / Art Asset Specification (v0.1 – v0.2)
 
 本清单用于指导正式美术替换（可直接发给 Claude / GPT 或画师）。
 项目内已内置全套精确尺寸的占位图，**只要按相同文件名和尺寸覆盖对应 PNG，再重新导出 `.pck` 即可进游戏生效，无需改代码。**
@@ -15,70 +15,95 @@
 
 ---
 
-## 1. 敌人与 Boss 立绘（透明背景，面朝左）
+## 一、v0.1 塔尔塔罗斯（第 1 幕）
+
+### 1.1 敌人与 Boss 立绘（透明背景，面朝左）
 
 | 文件路径（相对项目根目录） | 角色 | 推荐尺寸 | 主色与视觉关键词 |
 |---|---|---|---|
-| `UnderworldIncursion/images/monsters/numbskull.png` | 骷髅头 Numbskull | `512 × 512` | 漂浮的冥火骷髅，幽绿鬼火、裂纹头骨、张嘴冲撞姿势 |
+| `UnderworldIncursion/images/monsters/numbskull.png` | 骷髅头 Numbskull | `512 × 512` | 漂浮冥火骷髅，幽绿鬼火、裂纹头骨、张嘴冲撞 |
 | `UnderworldIncursion/images/monsters/wretched_pest.png` | 恶魂小鬼 Wretched Pest | `512 × 512` | 墨纪拉召唤的冥界小恶灵，紫黑烟雾躯体、发光爪牙 |
-| `UnderworldIncursion/images/monsters/wretched_thug.png` | 恶魂打手 Wretched Thug | `768 × 768` | 魁梧兜帽冥魂，扛着巨大石质/青铜重锤，蓝灰暗影长袍 |
-| `UnderworldIncursion/images/monsters/wretched_sneak.png` | 恶魂刺客 Wretched Sneak | `768 × 768` | 瘦削潜行冥魂，黑紫斗篷、半隐入雾中、双持匕首 |
-| `UnderworldIncursion/images/monsters/armored_thug.png` | 装甲恶魂打手（精英） | `768 × 768` | 身披厚重**黄金冥府板甲**的巨锤恶魂，甲胄泛冷金光泽 |
+| `UnderworldIncursion/images/monsters/wretched_thug.png` | 恶魂打手 Wretched Thug | `768 × 768` | 魁梧兜帽冥魂，扛巨大石质/青铜重锤，蓝灰暗影长袍 |
+| `UnderworldIncursion/images/monsters/wretched_sneak.png` | 恶魂刺客 Wretched Sneak | `768 × 768` | 瘦削潜行冥魂，黑紫斗篷、半隐入雾、双持匕首 |
+| `UnderworldIncursion/images/monsters/armored_thug.png` | 装甲恶魂打手（精英） | `768 × 768` | 身披厚重**黄金冥府板甲**的巨锤恶魂 |
 | `UnderworldIncursion/images/monsters/megaera.png` | 墨纪拉 Megaera（Boss） | `1024 × 1024` | 单翼暗紫复仇女神，长鞭缠绕幽紫冥火、冷峻神情 |
-| `UnderworldIncursion/images/monsters/alecto.png` | 阿勒克托 Alecto（Boss） | `1024 × 1024` | 猩红狂暴复仇女神，尖刺骨鞭与匕首、血红烈焰与疯笑 |
-| `UnderworldIncursion/images/monsters/tisiphone.png` | 提西福涅 Tisiphone（Boss） | `1024 × 1024` | 青碧死雾复仇女神，苍白面具感面容、幽绿锁链短鞭、死灵雾气 |
+| `UnderworldIncursion/images/monsters/alecto.png` | 阿勒克托 Alecto（Boss） | `1024 × 1024` | 猩红狂暴复仇女神，尖刺骨鞭与匕首、血红烈焰 |
+| `UnderworldIncursion/images/monsters/tisiphone.png` | 提西福涅 Tisiphone（Boss） | `1024 × 1024` | 青碧死雾复仇女神，苍白面具感、幽绿锁链短鞭 |
 
----
-
-## 2. 事件插图（横幅，不透明背景）
+### 1.2 事件插图（横幅，不透明背景）
 
 | 文件路径 | 事件 | 推荐尺寸 | 画面构图 |
 |---|---|---|---|
-| `UnderworldIncursion/images/events/chaos_gate.png` | 混沌之门 | `1920 × 900` | 尖塔石地板裂开一道深紫虚空裂隙，裂隙内漂浮星云、古老巨眼与几何符文 |
-| `UnderworldIncursion/images/events/sisyphus_and_bouldy.png` | 西西弗斯与巨石 | `1920 × 900` | 微笑的络腮胡旅人靠在一块带浅淡笑脸纹路的巨大圆石旁，温暖火把光映照冥界石墙 |
+| `UnderworldIncursion/images/events/chaos_gate.png` | 混沌之门 | `1920 × 900` | 石地板裂开深紫虚空裂隙，内有星云、巨眼与几何符文 |
+| `UnderworldIncursion/images/events/sisyphus_and_bouldy.png` | 西西弗斯与巨石 | `1920 × 900` | 微笑的络腮胡旅人靠在带浅淡笑脸纹路的巨大圆石旁 |
+
+### 1.3 能力、遗物与 UI 图标
+
+- **能力图标**（小 `64 × 64`：`images/powers/`，大 `256 × 256`：`images/powers/big/`）：
+  - `underworld_armor_power.png`（冥府护甲：裂纹金边盾牌）
+  - `lurk_power.png`（潜伏：紫黑雾中半隐眼睛）
+  - `fury_rage_power.png`（怒火：燃烧猩红漩涡）
+  - `murderers_mark_power.png`（谋杀印记：幽绿准星与滴血匕首）
+  - `extreme_measures_power.png`（极端手段：三翼交叉紫金徽记）
+- **遗物图标**（`94 × 94` 彩色、`94 × 94` 白色 `_outline.png`、`256 × 256` `big/`）：
+  - `bouldys_friendship.png`（巨石的友谊：友善微笑圆石）
+  - `chaos_pact.png`（混沌之契，5 种共用：虚空之眼紫黑卵石）
+- **Mod 封面与 Boss UI**：
+  - `UnderworldIncursion/mod_image.png`（`420 × 420`）
+  - `UnderworldIncursion/images/ui/furies_boss_icon.png` + `_outline.png`（`352 × 300`）
+  - `UnderworldIncursion/images/ui/furies_boss.png` + `_outline.png`（`88 × 88`）
 
 ---
 
-## 3. 能力图标（透明背景，简洁高辨识度）
+## 二、v0.2 阿斯福德（第 2 幕）
 
-每个能力需要一大一小两张（可先画 `256 × 256`，再等比缩小成 `64 × 64`）：
+### 2.1 敌人、精英与 Boss 立绘（透明背景，面朝左）
 
-| 小图标 (`64 × 64`) | 大图标 (`256 × 256`) | 能力 | 图标意象 |
+| 文件路径（相对项目根目录） | 角色 | 推荐尺寸 | 主色与视觉关键词 |
 |---|---|---|---|
-| `.../images/powers/underworld_armor_power.png` | `.../images/powers/big/underworld_armor_power.png` | 冥府护甲 | 裂纹中的金边冥界盾牌 |
-| `.../images/powers/lurk_power.png` | `.../images/powers/big/lurk_power.png` | 潜伏 | 紫黑烟雾中半隐的兜帽与眼睛 |
-| `.../images/powers/fury_rage_power.png` | `.../images/powers/big/fury_rage_power.png` | 怒火 | 燃烧的猩红漩涡 / 怒焰面纹 |
-| `.../images/powers/murderers_mark_power.png` | `.../images/powers/big/murderers_mark_power.png` | 谋杀印记 | 幽绿十字准星与滴血匕首印记 |
-| `.../images/powers/extreme_measures_power.png` | `.../images/powers/big/extreme_measures_power.png` | 极端手段 | 三翼交叉的紫金冥界徽记 |
+| `UnderworldIncursion/images/monsters/bloodless_bomber.png` | 骸骨投弹手 | `768 × 768` | 焦黑骸骨战士，手捧发光熔岩球、火星四溅 |
+| `UnderworldIncursion/images/monsters/bloodless_lout.png` | 跃击骸骨 | `768 × 768` | 巨型裂骨蛮汉，双拳包裹岩浆裂纹、前倾蓄力姿势 |
+| `UnderworldIncursion/images/monsters/dracon.png` | 烈焰魔龙 | `768 × 768` | 盘踞岩浆中的赤金蛇龙，张口喷射火星 |
+| `UnderworldIncursion/images/monsters/megagorgon.png` | 巨型美杜莎（精英） | `768 × 768` | 戴黄金甲饰的巨型蛇发漂浮头颅，翡翠石化双眸 |
+| `UnderworldIncursion/images/monsters/skull_crusher.png` | 碎颅巨柱（精英） | `768 × 768` | 刻满骷髅浮雕的悬浮黑曜石方柱，底部燃岩浆 |
+| `UnderworldIncursion/images/monsters/charon.png` | 冥河船夫·卡戎（隐藏精英） | `1024 × 1024` | 宽大黑紫斗篷、金帽檐遮面、手持巨型紫焰船桨 |
+| `UnderworldIncursion/images/monsters/bone_hydra.png` | 骨九头蛇·勒妮（Boss） | `1024 × 1024` | 巍峨白骨龙首与长颈，眼眶燃熔岩红光，背生骨刺 |
+| `UnderworldIncursion/images/monsters/hydra_magma_head.png` | 熔岩分头（召唤） | `512 × 512` | 炽红熔岩裂纹骨蛇头 |
+| `UnderworldIncursion/images/monsters/hydra_venom_head.png` | 毒雾分头（召唤） | `512 × 512` | 幽紫毒焰骨蛇头（可由主分头调色衍生） |
+| `UnderworldIncursion/images/monsters/hydra_slammer_head.png` | 猛击分头（召唤） | `512 × 512` | 厚重骨甲撞角蛇头（可由主分头调色衍生） |
+
+### 2.2 事件插图（`1920 × 900`，不透明背景）
+
+| 文件路径 | 事件 | 画面构图 |
+|---|---|---|
+| `UnderworldIncursion/images/events/eurydices_kitchen.png` | 欧律狄刻的炖锅 | 熔岩山洞中温馨的小灶台，橡树叶宁芙搅拌冒金光的炖锅 |
+| `UnderworldIncursion/images/events/charons_stash.png` | 卡戎的钱袋 | 紫雾冥河岸边无人小舟，船头放着闪亮冥币袋与紫光船桨 |
+
+### 2.3 卡牌卡面（小 `250 × 190`：`images/card_portraits/`，大 `1000 × 760`：`images/card_portraits/big/`）
+
+| 文件名 | 卡牌 | 画面意象 |
+|---|---|---|
+| `magma.png` | 熔岩（状态牌） | 龟裂黑曜石中翻涌的滚烫橙红岩浆与火星 |
+| `longing.png` | 眷恋（诅咒牌） | 暗紫薄雾中枯萎的金色石榴与断弦竖琴 |
+
+### 2.4 能力、遗物与 Boss UI 图标
+
+- **能力图标**（小 `64 × 64` + 大 `256 × 256`）：
+  - `hydra_shell_power.png`（无敌甲壳：白骨龟甲护盾）
+  - `ferrymans_toll_power.png`（渡船人之怒：冥币与紫光船桨）
+  - `hydra_magma_head_power.png` / `hydra_venom_head_power.png` / `hydra_wave_head_power.png` / `hydra_fury_head_power.png`（可画 1 张九头蛇徽记底图后分别调成红/紫/蓝/橙四色！）
+- **遗物图标**（`94 × 94` + `_outline.png` + `256 × 256` `big/`）：
+  - `charons_loyalty_card.png`（卡戎的会员卡：紫金纹路冥界石板令牌）
+  - `golden_leaf_aroma.png`（金叶余香：发光金橡叶与木碗）
+- **骨九头蛇 Boss UI 图标**：
+  - `UnderworldIncursion/images/ui/bone_hydra_boss_icon.png` + `_outline.png`（`352 × 300`）
+  - `UnderworldIncursion/images/ui/bone_hydra_boss.png` + `_outline.png`（`88 × 88`）
 
 ---
 
-## 4. 遗物图标（透明背景）
+## 三、替换后调整立绘缩放/位置（可选）
 
-每件遗物包含 3 张：`94 × 94` 彩色图标、`94 × 94` 白色轮廓图（`_outline.png`）、`256 × 256` 高清图（`big/`）：
-
-| 遗物 | 彩色 (`94 × 94`) | 轮廓 (`94 × 94`) | 高清 (`256 × 256`) | 图标意象 |
-|---|---|---|---|---|
-| 巨石的友谊 | `.../images/relics/bouldys_friendship.png` | `..._outline.png` | `.../big/bouldys_friendship.png` | 带极淡友善微笑石纹的圆石 |
-| 混沌之契（5 种共用） | `.../images/relics/chaos_pact.png` | `..._outline.png` | `.../big/chaos_pact.png` | 悬浮着一只虚空之眼的紫黑卵石 |
-
----
-
-## 5. UI 图标与 Mod 封面
-
-| 文件路径 | 用途 | 推荐尺寸 | 说明 |
-|---|---|---|---|
-| `UnderworldIncursion/mod_image.png` | Mod 管理器封面 | `420 × 420` | 冥府裂隙与三女神剪影，暗紫+暗金主题 |
-| `UnderworldIncursion/images/ui/furies_boss_icon.png` | 地图 Boss 节点图标 | `352 × 300` | 透明背景，复仇女神双翼+骷髅徽章 |
-| `UnderworldIncursion/images/ui/furies_boss_icon_outline.png` | 地图 Boss 节点外框 | `352 × 300` | 透明背景，同轮廓白色线条 |
-| `UnderworldIncursion/images/ui/furies_boss.png` | 历程记录 Boss 图标 | `88 × 88` | 透明背景，Boss 节点图标缩略版 |
-| `UnderworldIncursion/images/ui/furies_boss_outline.png` | 历程记录 Boss 外框 | `88 × 88` | 透明背景，同轮廓白色线条 |
-
----
-
-## 6. 替换后调整立绘缩放/位置（可选）
-
-如果换上正式立绘后觉得敌人站位偏高、偏低或尺寸偏大，直接编辑对应 `.tscn` 文件（如 `UnderworldIncursion/scenes/creature_visuals/megaera.tscn`）里的：
+如果换上正式立绘后觉得敌人站位偏高、偏低或尺寸偏大，直接编辑对应 `.tscn` 文件（如 `UnderworldIncursion/scenes/creature_visuals/bone_hydra.tscn`）里的：
 - `Visuals` 的 `scale` 和 `position`
 - `IntentPos`（敌人意图图标头顶位置）
 - `Bounds`（鼠标悬停判定框）

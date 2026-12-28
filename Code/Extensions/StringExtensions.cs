@@ -65,6 +65,29 @@ public static class StringExtensions
         return imageFileName.RelicImagePath();
     }
 
+    public static string CardImagePath(this string imageFileName)
+    {
+        string path = $"{MainFile.ResPath}/images/card_portraits/{imageFileName}";
+        if (ResourceLoader.Exists(path))
+        {
+            return path;
+        }
+
+        MainFile.Logger.Warn($"Could not find card portrait at {path}, falling back to magma.png.");
+        return $"{MainFile.ResPath}/images/card_portraits/magma.png";
+    }
+
+    public static string BigCardImagePath(this string imageFileName)
+    {
+        string path = $"{MainFile.ResPath}/images/card_portraits/big/{imageFileName}";
+        if (ResourceLoader.Exists(path))
+        {
+            return path;
+        }
+
+        return imageFileName.CardImagePath();
+    }
+
     public static string UiPath(this string fileName)
     {
         return $"{MainFile.ResPath}/images/ui/{fileName}";

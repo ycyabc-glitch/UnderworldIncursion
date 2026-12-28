@@ -12,5 +12,23 @@
   "UNDERWORLDINCURSION-ARMORED_THUG_ELITE.loss": "{character}没能击碎冥府的金色重甲。",
 
   "UNDERWORLDINCURSION-FURIES_BOSS.title": "复仇三女神",
-  "UNDERWORLDINCURSION-FURIES_BOSS.loss": "{character}被复仇女神押回了冥河深处。"
+  "UNDERWORLDINCURSION-FURIES_BOSS.loss": "{character}被复仇女神押回了冥河深处。",
+
+  "UNDERWORLDINCURSION-BLOODLESS_SKIRMISH_WEAK.title": "骸骨散兵",
+  "UNDERWORLDINCURSION-BLOODLESS_SKIRMISH_WEAK.loss": "{character}被阿斯福德的熔岩炸弹炸得焦头烂额。",
+
+  "UNDERWORLDINCURSION-MAGMA_AMBUSH_NORMAL.title": "岩浆伏击",
+  "UNDERWORLDINCURSION-MAGMA_AMBUSH_NORMAL.loss": "{character}在滚烫的岩浆浪潮中倒下了。",
+
+  "UNDERWORLDINCURSION-TWIN_DRACONS_NORMAL.title": "双龙吐息",
+  "UNDERWORLDINCURSION-TWIN_DRACONS_NORMAL.loss": "{character}化作了阿斯福德烈焰下的灰烬。",
+
+  "UNDERWORLDINCURSION-MEGAGORGON_DUO_ELITE.title": "美杜莎与碎颅巨柱",
+  "UNDERWORLDINCURSION-MEGAGORGON_DUO_ELITE.loss": "{character}在石化凝视下没能躲开从天而降的巨柱。",
+
+  "UNDERWORLDINCURSION-CHARON_EVENT_ELITE.title": "冥河船夫·卡戎",
+  "UNDERWORLDINCURSION-CHARON_EVENT_ELITE.loss": "{character}明白了永远不该动冥河船夫的钱袋。",
+
+  "UNDERWORLDINCURSION-BONE_HYDRA_BOSS.title": "骨九头蛇·勒妮",
+  "UNDERWORLDINCURSION-BONE_HYDRA_BOSS.loss": "{character}被无穷无尽的九头蛇骸骨吞没了。"
 }

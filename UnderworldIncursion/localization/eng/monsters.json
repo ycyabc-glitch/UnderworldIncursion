@@ -43,5 +43,57 @@
   "UNDERWORLDINCURSION-TISIPHONE.moves.HUNT.title": "Hunt",
   "UNDERWORLDINCURSION-TISIPHONE.moves.EXECUTION.title": "Execution",
   "UNDERWORLDINCURSION-TISIPHONE.banter.whisper": "...Murderer...",
-  "UNDERWORLDINCURSION-TISIPHONE.banter.execution": "MURDERER!!"
+  "UNDERWORLDINCURSION-TISIPHONE.banter.execution": "MURDERER!!",
+
+  "UNDERWORLDINCURSION-BLOODLESS_BOMBER.name": "Bloodless Bomber",
+  "UNDERWORLDINCURSION-BLOODLESS_BOMBER.moves.MAGMA_BOMB.title": "Magma Bomb",
+  "UNDERWORLDINCURSION-BLOODLESS_BOMBER.moves.RELOAD.title": "Reload",
+  "UNDERWORLDINCURSION-BLOODLESS_BOMBER.moves.DOUBLE_TOSS.title": "Double Toss",
+
+  "UNDERWORLDINCURSION-BLOODLESS_LOUT.name": "Bloodless Lout",
+  "UNDERWORLDINCURSION-BLOODLESS_LOUT.moves.LEAP_PREP.title": "Coil to Leap",
+  "UNDERWORLDINCURSION-BLOODLESS_LOUT.moves.MAGMA_SLAM.title": "Magma Slam",
+  "UNDERWORLDINCURSION-BLOODLESS_LOUT.moves.PUNCH.title": "Haymaker",
+
+  "UNDERWORLDINCURSION-DRACON.name": "Dracon",
+  "UNDERWORLDINCURSION-DRACON.moves.SCORCHING_GAZE.title": "Scorching Gaze",
+  "UNDERWORLDINCURSION-DRACON.moves.FLAME_BREATH.title": "Flame Breath",
+  "UNDERWORLDINCURSION-DRACON.moves.SUBMERGE.title": "Submerge",
+
+  "UNDERWORLDINCURSION-MEGAGORGON.name": "Megagorgon",
+  "UNDERWORLDINCURSION-MEGAGORGON.moves.PETRIFYING_GAZE.title": "Petrifying Gaze",
+  "UNDERWORLDINCURSION-MEGAGORGON.moves.SERPENT_BARRAGE.title": "Serpent Barrage",
+  "UNDERWORLDINCURSION-MEGAGORGON.moves.FORTIFY_SHELL.title": "Fortify Shell",
+
+  "UNDERWORLDINCURSION-SKULL_CRUSHER.name": "Skull-Crusher",
+  "UNDERWORLDINCURSION-SKULL_CRUSHER.moves.ASCEND.title": "Ascend",
+  "UNDERWORLDINCURSION-SKULL_CRUSHER.moves.SKY_CRUSH.title": "Sky Crush",
+  "UNDERWORLDINCURSION-SKULL_CRUSHER.moves.RECOVER.title": "Recover",
+
+  "UNDERWORLDINCURSION-CHARON.name": "Charon, Stygian Boatman",
+  "UNDERWORLDINCURSION-CHARON.moves.OAR_SWEEP.title": "Oar Sweep",
+  "UNDERWORLDINCURSION-CHARON.moves.STYGIAN_TIDE.title": "Stygian Tide",
+  "UNDERWORLDINCURSION-CHARON.moves.SOUL_FLAME.title": "Soul Flame",
+  "UNDERWORLDINCURSION-CHARON.banter.intro": "\"Hrrrghhh...\" (Charon brandishes his oar!)",
+  "UNDERWORLDINCURSION-CHARON.banter.tide": "\"Grrraaaahhh...!\"",
+
+  "UNDERWORLDINCURSION-BONE_HYDRA.name": "Lernie, the Bone Hydra",
+  "UNDERWORLDINCURSION-BONE_HYDRA.moves.HEAD_SLAM.title": "Head Slam",
+  "UNDERWORLDINCURSION-BONE_HYDRA.moves.MULTI_BITE.title": "Frenzied Bite",
+  "UNDERWORLDINCURSION-BONE_HYDRA.moves.MAGMA_BREATH.title": "Magma Breath",
+  "UNDERWORLDINCURSION-BONE_HYDRA.moves.HYDRA_ROAR.title": "Hydra Roar",
+  "UNDERWORLDINCURSION-BONE_HYDRA.moves.SUMMON_HEADS.title": "Regenerate Heads",
+  "UNDERWORLDINCURSION-BONE_HYDRA.moves.SUMMON_HEADS_FINAL.title": "Final Regeneration",
+  "UNDERWORLDINCURSION-BONE_HYDRA.moves.SHELL_BREATH.title": "Shelled Breath",
+  "UNDERWORLDINCURSION-BONE_HYDRA.banter.roar": "(Ancient bones rattle across the magma lake!)",
+  "UNDERWORLDINCURSION-BONE_HYDRA.banter.summon": "(Lernie curls behind an impervious shell as fresh heads erupt!)",
+
+  "UNDERWORLDINCURSION-HYDRA_MAGMA_HEAD.name": "Magma Head",
+  "UNDERWORLDINCURSION-HYDRA_MAGMA_HEAD.moves.SPIT_MAGMA.title": "Spit Magma",
+
+  "UNDERWORLDINCURSION-HYDRA_VENOM_HEAD.name": "Venom Head",
+  "UNDERWORLDINCURSION-HYDRA_VENOM_HEAD.moves.VENOM_SPIT.title": "Venom Spit",
+
+  "UNDERWORLDINCURSION-HYDRA_SLAMMER_HEAD.name": "Slammer Head",
+  "UNDERWORLDINCURSION-HYDRA_SLAMMER_HEAD.moves.HEAD_BASH.title": "Bone Bash"
 }

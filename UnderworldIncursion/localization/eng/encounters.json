@@ -12,5 +12,23 @@
   "UNDERWORLDINCURSION-ARMORED_THUG_ELITE.loss": "{character} could not shatter the golden Underworld armor.",
 
   "UNDERWORLDINCURSION-FURIES_BOSS.title": "The Furies",
-  "UNDERWORLDINCURSION-FURIES_BOSS.loss": "{character} was dragged back into the River Styx by the Furies."
+  "UNDERWORLDINCURSION-FURIES_BOSS.loss": "{character} was dragged back into the River Styx by the Furies.",
+
+  "UNDERWORLDINCURSION-BLOODLESS_SKIRMISH_WEAK.title": "Bloodless Skirmish",
+  "UNDERWORLDINCURSION-BLOODLESS_SKIRMISH_WEAK.loss": "{character} was overwhelmed by Asphodel magma bombs.",
+
+  "UNDERWORLDINCURSION-MAGMA_AMBUSH_NORMAL.title": "Magma Ambush",
+  "UNDERWORLDINCURSION-MAGMA_AMBUSH_NORMAL.loss": "{character} fell amidst the scorching waves of Asphodel.",
+
+  "UNDERWORLDINCURSION-TWIN_DRACONS_NORMAL.title": "Twin Dracons",
+  "UNDERWORLDINCURSION-TWIN_DRACONS_NORMAL.loss": "{character} was reduced to ash by Dracon flame breath.",
+
+  "UNDERWORLDINCURSION-MEGAGORGON_DUO_ELITE.title": "Megagorgon & Skull-Crusher",
+  "UNDERWORLDINCURSION-MEGAGORGON_DUO_ELITE.loss": "{character} was petrified beneath a descending Skull-Crusher.",
+
+  "UNDERWORLDINCURSION-CHARON_EVENT_ELITE.title": "Charon, Stygian Boatman",
+  "UNDERWORLDINCURSION-CHARON_EVENT_ELITE.loss": "{character} learned never to touch the Ferryman's obols.",
+
+  "UNDERWORLDINCURSION-BONE_HYDRA_BOSS.title": "Lernie, the Bone Hydra",
+  "UNDERWORLDINCURSION-BONE_HYDRA_BOSS.loss": "{character} was swallowed by an endless swarm of Bone Hydra heads."
 }

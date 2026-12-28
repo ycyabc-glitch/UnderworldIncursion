@@ -20,5 +20,29 @@
   "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.smartDescription": "另外两位复仇女神的虚影将在第[blue]3[/blue]和第[blue]6[/blue]回合各出手一次。",
   "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.megaera": "墨纪拉虚影：「别把我忘了！」",
   "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.alecto": "阿勒克托虚影：「我也来插一脚！」",
-  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.tisiphone": "提西福涅虚影：「……杀人犯……」"
+  "UNDERWORLDINCURSION-EXTREME_MEASURES_POWER.phantom.tisiphone": "提西福涅虚影：「……杀人犯……」",
+
+  "UNDERWORLDINCURSION-HYDRA_SHELL_POWER.title": "无敌甲壳",
+  "UNDERWORLDINCURSION-HYDRA_SHELL_POWER.description": "只要场上仍有存活的九头蛇分头，免疫一切伤害。击杀全部分头后甲壳碎裂，陷入[gold]击晕[/gold]1回合并永久获得[blue]2[/blue]点[gold]力量[/gold]。",
+  "UNDERWORLDINCURSION-HYDRA_SHELL_POWER.smartDescription": "只要场上仍有存活的九头蛇分头，免疫一切伤害。击杀全部分头后甲壳碎裂，陷入[gold]击晕[/gold]1回合并永久获得[blue]2[/blue]点[gold]力量[/gold]。",
+
+  "UNDERWORLDINCURSION-FERRYMANS_TOLL_POWER.title": "渡船人之怒",
+  "UNDERWORLDINCURSION-FERRYMANS_TOLL_POWER.description": "玩家每持有[gold]{GoldStep}[/gold]金币，卡戎开局额外获得[blue]1[/blue]点[gold]力量[/gold]（最高+[blue]{MaxBonus}[/blue]）。",
+  "UNDERWORLDINCURSION-FERRYMANS_TOLL_POWER.smartDescription": "因你身上的金币，卡戎获得了额外[blue]{Amount}[/blue]点[gold]力量[/gold]（每{GoldStep}金币+1，上限+{MaxBonus}）。",
+
+  "UNDERWORLDINCURSION-HYDRA_MAGMA_HEAD_POWER.title": "熔岩主头",
+  "UNDERWORLDINCURSION-HYDRA_MAGMA_HEAD_POWER.description": "勒妮每次执行主要攻击招式时，额外往弃牌堆洗入[blue]1[/blue]张[red]熔岩[/red]。",
+  "UNDERWORLDINCURSION-HYDRA_MAGMA_HEAD_POWER.smartDescription": "勒妮每次执行主要攻击招式时，额外往弃牌堆洗入[blue]1[/blue]张[red]熔岩[/red]。",
+
+  "UNDERWORLDINCURSION-HYDRA_VENOM_HEAD_POWER.title": "紫毒主头",
+  "UNDERWORLDINCURSION-HYDRA_VENOM_HEAD_POWER.description": "勒妮每次执行主要攻击招式时，额外施加[blue]1[/blue]层[gold]虚弱[/gold]。",
+  "UNDERWORLDINCURSION-HYDRA_VENOM_HEAD_POWER.smartDescription": "勒妮每次执行主要攻击招式时，额外施加[blue]1[/blue]层[gold]虚弱[/gold]。",
+
+  "UNDERWORLDINCURSION-HYDRA_WAVE_HEAD_POWER.title": "蓝浪主头",
+  "UNDERWORLDINCURSION-HYDRA_WAVE_HEAD_POWER.description": "每逢偶数回合结束时，勒妮获得[blue]{Block}[/blue]点[gold]格挡[/gold]。",
+  "UNDERWORLDINCURSION-HYDRA_WAVE_HEAD_POWER.smartDescription": "每逢偶数回合结束时，勒妮获得[blue]{Block}[/blue]点[gold]格挡[/gold]。",
+
+  "UNDERWORLDINCURSION-HYDRA_FURY_HEAD_POWER.title": "橙暴主头",
+  "UNDERWORLDINCURSION-HYDRA_FURY_HEAD_POWER.description": "勒妮开局额外获得[blue]2[/blue]点[gold]力量[/gold]。",
+  "UNDERWORLDINCURSION-HYDRA_FURY_HEAD_POWER.smartDescription": "勒妮开局额外获得[blue]2[/blue]点[gold]力量[/gold]。"
 }

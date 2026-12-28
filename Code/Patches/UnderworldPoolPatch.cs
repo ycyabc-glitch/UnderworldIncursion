@@ -16,15 +16,16 @@ namespace UnderworldIncursion.Code.Patches;
 [HarmonyPatch]
 public static class UnderworldPoolPatch
 {
-    private static readonly Type[] Act1Types =
+    private static readonly Type[] SupportedActTypes =
     [
         typeof(Overgrowth),
-        typeof(Underdocks)
+        typeof(Underdocks),
+        typeof(Hive)
     ];
 
     private static IEnumerable<MethodBase> TargetMethods()
     {
-        foreach (Type actType in Act1Types)
+        foreach (Type actType in SupportedActTypes)
         {
             MethodInfo? method = actType.GetMethod(
                 nameof(ActModel.GenerateAllEncounters),

@@ -37,5 +37,30 @@
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.HEAL.description": "Sisyphus hands you a warm parcel of rations. \"Take care of yourself out there, friend!\"",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.GOLD.description": "A jingling handful of Underworld obols lands in your pouch. \"No use to me here—go buy yourself something nice!\"",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.DARKNESS.description": "A gentle wisp of Underworld Darkness seeps into your card, sharpening its edge.",
-  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.BOULDY.description": "You give the boulder a friendly pat. It says nothing, yet somehow you feel... [gold]Bouldy believes in you[/gold]."
+  "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.BOULDY.description": "You give the boulder a friendly pat. It says nothing, yet somehow you feel... [gold]Bouldy believes in you[/gold].",
+
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.title": "Eurydice's Kitchen",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.description": "Through the blistering heat drifts a [gold]mouthwatering aroma[/gold] and a warm, bright melody. An oak-crowned nymph joyfully stirs a bubbling cauldron.\n\"Hey! You look famished! Sit down and try one of my specialties—pick whichever you like!\"",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.AMBROSIA_DELIGHT.title": "Ambrosia Delight",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.AMBROSIA_DELIGHT.description": "Gain [green]+{MaxHp}[/green] Max HP (and heal the same amount).",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.REFRESHING_NECTAR.title": "Refreshing Nectar",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.REFRESHING_NECTAR.description": "Obtain [gold]Golden Leaf Aroma[/gold] (+1 Energy and +1 card draw on Turn 1 for 3 combats).",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.POM_PORRIDGE.title": "Pom Porridge",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.POM_PORRIDGE.description": "[green]Upgrade[/green] [blue]{Upgrades}[/blue] random cards and add the Curse [red]Longing[/red] to your deck.",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.AMBROSIA_DELIGHT.description": "The piping-hot stew warms you to the bone. \"Good, right? Safe travels out there, hon!\"",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.REFRESHING_NECTAR.description": "The crisp golden fragrance refreshes your senses, making every stride feel effortless.",
+  "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.POM_PORRIDGE.description": "The tart pomegranate reduction surges with power, though a bittersweet tune lingers in your mind...",
+
+  "UNDERWORLDINCURSION-CHARONS_STASH.title": "Charon's Stash",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.description": "An unmanned Stygian skiff bobs quietly along a shadowy bank. A [gold]bulging sack of obols[/gold] sits right on the bow beside an oar glowing with [purple]eerie violet mist[/purple]...",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.BORROW_STASH.title": "\"Borrow\" the Stash",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.BORROW_STASH.description": "Gain [gold]{StealGold}[/gold] Gold and [red]immediately fight Charon[/red]! Victory awards [gold]Charon's Loyalty Card[/gold].",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.PAY_FERRY.title": "Pay the Ferryman",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.PAY_FERRY.description": "Pay [red]{FerryCost}[/red] Gold to [green]remove[/green] [blue]1[/blue] card from your deck.",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.PAY_FERRY_LOCKED.title": "Locked",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.PAY_FERRY_LOCKED.description": "Requires at least {FerryCost} Gold and a removable card.",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.LEAVE.title": "Leave Politely",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.LEAVE.description": "Nothing happens.",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.PAY_FERRY.description": "You place the fare neatly on the bow. An approving rumble echoes through the fog as a burden lifts from your deck.",
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.LEAVE.description": "A wise choice. You back away quietly from the Stygian shore."
 }
