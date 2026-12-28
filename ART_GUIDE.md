@@ -1,4 +1,4 @@
-# 美术资源规范书 / Art Asset Specification (v0.1 – v0.2)
+# 美术资源规范书 / Art Asset Specification (v0.1 – v0.3)
 
 本清单用于指导正式美术替换（可直接发给 Claude / GPT 或画师）。
 项目内已内置全套精确尺寸的占位图，**只要按相同文件名和尺寸覆盖对应 PNG，再重新导出 `.pck` 即可进游戏生效，无需改代码。**
@@ -101,9 +101,44 @@
 
 ---
 
-## 三、替换后调整立绘缩放/位置（可选）
+## 三、v0.3 极乐世界（第 3 幕）
 
-如果换上正式立绘后觉得敌人站位偏高、偏低或尺寸偏大，直接编辑对应 `.tscn` 文件（如 `UnderworldIncursion/scenes/creature_visuals/bone_hydra.tscn`）里的：
+### 3.1 敌人、精英与 Boss 立绘（透明背景，面朝左）
+
+| 文件路径（相对项目根目录） | 角色 | 推荐尺寸 | 主色与视觉关键词 |
+|---|---|---|---|
+| `UnderworldIncursion/images/monsters/soul_orb.png` | 游离魂球（复活核心） | `512 × 512` | 漂浮的青蓝发光魂球，内部有凝视瞳孔与金色星环 |
+| `UnderworldIncursion/images/monsters/flamewheel.png` | 火焰战车 | `512 × 512` | 冒火星的迷你青铜独轮战车，轮轴嵌着烈焰骷髅 |
+| `UnderworldIncursion/images/monsters/greatshield_exalted.png` | 极乐大盾兵 | `768 × 768` | 青金盔甲英魂重盾手，举着刻有桂冠纹路的巨盾 |
+| `UnderworldIncursion/images/monsters/brightbow_exalted.png` | 极乐弓手 | `768 × 768` | 碧青披风英魂射手，拉满发光翡翠长弓 |
+| `UnderworldIncursion/images/monsters/asterius.png` | 阿斯忒里俄斯（精英/Boss 共用） | `1024 × 1024` | 威严雄壮的米诺陶洛斯，肩扛双面黄金巨斧、青铜护肩 |
+| `UnderworldIncursion/images/monsters/theseus.png` | 忒修斯（Boss） | `1024 × 1024` | 傲慢的黄金羽冠英雄，手持镀金圆盾与长矛、青碧战袍 |
+
+### 3.2 事件插图（`1920 × 900`，不透明背景）
+
+| 文件路径 | 事件 | 画面构图 |
+|---|---|---|
+| `UnderworldIncursion/images/events/patroclus.png` | 帕特洛克勒斯 | 雾霭缭绕的碧青忘川河岸，倦怠古希腊战士坐在石阶上，身旁摆着长矛与金杯 |
+
+### 3.3 能力、遗物与 Boss UI 图标
+
+- **能力图标**（小 `64 × 64` + 大 `256 × 256`）：
+  - `exalted_soul_power.png`（英魂重生：青蓝魂球与桂冠）
+  - `phalanx_power.png`（正面格挡：倾斜反光的金边巨盾）
+  - `champions_fury_power.png`（冠军之怒：交叉的巨斧与长矛燃起金焰）
+  - `aegis_guard_power.png`（神盾护体：发光雅典娜神盾纹章）
+- **遗物图标**（`94 × 94` + `_outline.png` + `256 × 256` `big/`）：
+  - `kiss_of_styx.png`（冥河之吻：红金双色冥河圣杯 / 死里逃生印记）
+  - `spear_of_achilles.png`（阿喀琉斯的长矛：青铜桂冠长矛矛尖）
+- **双子冠军 Boss UI 图标**：
+  - `UnderworldIncursion/images/ui/champions_boss_icon.png` + `_outline.png`（`352 × 300`：牛头双角与英雄羽冠徽章）
+  - `UnderworldIncursion/images/ui/champions_boss.png` + `_outline.png`（`88 × 88`）
+
+---
+
+## 四、替换后调整立绘缩放/位置（可选）
+
+如果换上正式立绘后觉得敌人站位偏高、偏低或尺寸偏大，直接编辑对应 `.tscn` 文件（如 `UnderworldIncursion/scenes/creature_visuals/theseus.tscn`）里的：
 - `Visuals` 的 `scale` 和 `position`
 - `IntentPos`（敌人意图图标头顶位置）
 - `Bounds`（鼠标悬停判定框）

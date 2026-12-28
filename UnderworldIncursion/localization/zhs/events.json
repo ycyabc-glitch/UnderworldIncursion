@@ -5,7 +5,6 @@
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.ENTER_RIFT.description": "失去[red]{HpLoss}[/red]点生命。从[blue]2[/blue]个随机[purple]混沌恩赐[/purple]中选择[blue]1[/blue]个。",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.LEAVE.title": "离开",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.LEAVE.description": "无事发生。",
-
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.description": "你纵身跃入无尽虚空。万千星尘与破碎的眼眸在黑暗中缓缓睁开，两道[purple]混沌之契[/purple]悬浮在你眼前——每一道都需要你熬过[blue]3[/blue]场战斗的诅咒，方可兑现奖赏。",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FOG.title": "迷雾之契",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FOG.description": "[red]诅咒（3场）[/red]：首回合少抽1张牌。\n[green]奖励[/green]：后续4次卡牌奖励各多1个选项。",
@@ -17,10 +16,8 @@
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.GREED.description": "[red]诅咒（3场）[/red]：商店价格+25%。\n[green]奖励[/green]：获得150金币。",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.HAZE.title": "昏沉之契",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.HAZE.description": "[red]诅咒（3场）[/red]：战斗开始时往抽牌堆洗入1张眩晕。\n[green]奖励[/green]：升级3张随机卡牌。",
-
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.BOON_ACCEPTED.description": "「[purple]有趣的选择……祝你走得更远，小东西。[/purple]」\n虚空在你身后缓缓闭合，你回到了尖塔的走廊中。",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.LEAVE.description": "「[purple]哦？真是谨慎呢。下次再会吧。[/purple]」\n裂隙化作一缕紫烟消散在空气中。",
-
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.title": "西西弗斯与巨石",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.description": "一个满身尘土却笑得格外爽朗的男人正靠在一块[gold]巨大的圆石[/gold]旁歇脚。\n「哟，朋友！爬塔可真不容易啊。别客气，我这儿东西不多，但都可以拿去——对了，要和巨石打个招呼吗？」",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.HEAL.title": "接受治疗",
@@ -33,12 +30,10 @@
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.DARKNESS_LOCKED.description": "牌组中没有可升级的牌。",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.BOULDY.title": "和巨石打招呼",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.BOULDY.description": "获得遗物[gold]巨石的友谊[/gold]。",
-
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.HEAL.description": "西西弗斯把一袋温热的补给递给你。「好好保重，朋友！回头见！」",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.GOLD.description": "一捧叮当作响的冥币落入你的行囊。「这些我可花不着，你留着买点好东西吧！」",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.DARKNESS.description": "一缕温润的冥府黑暗融入你的卡牌，令它焕发出新的锋芒。",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.BOULDY.description": "你伸手拍了拍巨石。它沉默不语，但你莫名觉得……[gold]巨石相信你[/gold]。",
-
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.title": "欧律狄刻的炖锅",
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.description": "热浪滚滚的走廊拐角处，竟飘来一阵令人垂涎的[gold]炖菜香气[/gold]与轻快歌声。一位头上长满橡树叶的宁芙正兴高采烈地搅动着一口大锅。\n「嘿！你看起来饿坏了！快坐下来尝尝我的新菜谱吧——选一样！」",
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.AMBROSIA_DELIGHT.title": "丰盛炖菜",
@@ -50,7 +45,6 @@
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.AMBROSIA_DELIGHT.description": "热腾腾的炖菜下肚，你浑身充满了暖意。「哈哈，好吃吧！一路顺风，小家伙！」",
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.REFRESHING_NECTAR.description": "清甜的金叶香气令你精神一振，仿佛每一步都轻盈了不少。",
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.POM_PORRIDGE.description": "酸甜浓烈的石榴汁赋予了你强大的力量，但那段挥之不去的旋律也萦绕在你的脑海中……",
-
   "UNDERWORLDINCURSION-CHARONS_STASH.title": "卡戎的钱袋",
   "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.description": "幽暗的岸边停着一艘无人看管的冥河渡船。船头明晃晃地摆着一只[gold]鼓鼓囊囊的冥币钱袋[/gold]，旁边斜插着一根泛着[purple]诡异紫光[/purple]的船桨……",
   "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.BORROW_STASH.title": "「借走」钱袋",
@@ -62,5 +56,17 @@
   "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.LEAVE.title": "礼貌离开",
   "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.LEAVE.description": "无事发生。",
   "UNDERWORLDINCURSION-CHARONS_STASH.pages.PAY_FERRY.description": "你把渡资整齐地放在船头。迷雾中传来一声满意的低吟，你卸下了牌组中多余的负担。",
-  "UNDERWORLDINCURSION-CHARONS_STASH.pages.LEAVE.description": "明智的决定。你悄悄退开了冥河岸边。"
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.LEAVE.description": "明智的决定。你悄悄退开了冥河岸边。",
+  "UNDERWORLDINCURSION-PATROCLUS.title": "帕特洛克勒斯",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.description": "静谧的忘川河畔，一位面容倦怠的昔日英雄独自坐在石阶上。他抬眼看了看你，随手推过三件极乐世界的珍贵补给：\n「拿走吧，异乡人。这些东西我早已用不上了。」",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.KISS_OF_STYX.title": "冥河之吻",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.KISS_OF_STYX.description": "获得遗物[gold]冥河之吻[/gold]（抵挡一次致命伤害并回复30%最大生命）。",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.AMBROSIA.title": "神饮仙酒",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.AMBROSIA.description": "回复[green]全部生命[/green]。",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.SPEAR_OF_ACHILLES.title": "阿喀琉斯的长矛",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.SPEAR_OF_ACHILLES.description": "从[blue]3[/blue]张已升级的[gold]稀有攻击牌[/gold]中选择[blue]1[/blue]张加入牌组，并获得遗物[gold]阿喀琉斯的长矛[/gold]（下场战斗开局+2力量）。",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.SPEAR_SELECT.prompt": "选择1张已升级的稀有攻击牌加入牌组",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.KISS_OF_STYX.description": "「多留一条命，总比什么都不剩强。」帕特洛克勒斯重新闭上了双眼。",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.AMBROSIA.description": "金色的仙酒流遍全身，你身上的伤势顷刻间尽数愈合。",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.SPEAR_OF_ACHILLES.description": "「替他好好挥舞这份锋芒吧……」一股灼热的战意涌上你的臂膀。"
 }

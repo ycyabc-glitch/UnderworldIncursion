@@ -20,7 +20,8 @@ public static class UnderworldPoolPatch
     [
         typeof(Overgrowth),
         typeof(Underdocks),
-        typeof(Hive)
+        typeof(Hive),
+        typeof(Glory)
     ];
 
     private static IEnumerable<MethodBase> TargetMethods()

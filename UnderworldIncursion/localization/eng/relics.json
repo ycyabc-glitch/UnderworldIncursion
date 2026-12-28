@@ -2,32 +2,31 @@
   "UNDERWORLDINCURSION-BOULDYS_FRIENDSHIP.title": "Bouldy's Friendship",
   "UNDERWORLDINCURSION-BOULDYS_FRIENDSHIP.description": "At the start of each combat, gain [blue]{Block}[/blue] [gold]Block[/gold].",
   "UNDERWORLDINCURSION-BOULDYS_FRIENDSHIP.flavor": "You believe in Bouldy, and Bouldy believes in you.",
-
   "UNDERWORLDINCURSION-CHAOS_PACT_FOG.title": "Chaos Pact: Fog",
   "UNDERWORLDINCURSION-CHAOS_PACT_FOG.description": "For the next [blue]{Combats}[/blue] combats, draw [red]1[/red] fewer card on Turn 1. Afterwards, your next [blue]{RewardCount}[/blue] card rewards offer [green]1[/green] extra choice.",
   "UNDERWORLDINCURSION-CHAOS_PACT_FOG.flavor": "\"Beyond the veil, more possibilities await.\"",
-
   "UNDERWORLDINCURSION-CHAOS_PACT_FURY.title": "Chaos Pact: Fury",
   "UNDERWORLDINCURSION-CHAOS_PACT_FURY.description": "For the next [blue]{Combats}[/blue] combats, enemies start combat with [red]1[/red] [gold]Strength[/gold]. Afterwards, obtain [green]1[/green] random Relic.",
   "UNDERWORLDINCURSION-CHAOS_PACT_FURY.flavor": "\"Fiercer trials yield finer treasures.\"",
-
   "UNDERWORLDINCURSION-CHAOS_PACT_BLOOD.title": "Chaos Pact: Blood",
   "UNDERWORLDINCURSION-CHAOS_PACT_BLOOD.description": "For the next [blue]{Combats}[/blue] combats, lose [red]1[/red] HP at the start of each turn. Afterwards, gain [green]+{MaxHp}[/green] Max HP.",
   "UNDERWORLDINCURSION-CHAOS_PACT_BLOOD.flavor": "\"A trifle of blood, traded for a sturdier vessel.\"",
-
   "UNDERWORLDINCURSION-CHAOS_PACT_GREED.title": "Chaos Pact: Greed",
   "UNDERWORLDINCURSION-CHAOS_PACT_GREED.description": "For the next [blue]{Combats}[/blue] combats, Merchant prices are [red]25%[/red] higher. Afterwards, gain [gold]{Gold}[/gold] Gold.",
   "UNDERWORLDINCURSION-CHAOS_PACT_GREED.flavor": "\"Mortals are ever so fond of gleaming trinkets.\"",
-
   "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.title": "Chaos Pact: Haze",
   "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.description": "For the next [blue]{Combats}[/blue] combats, start combat with [red]1[/red] [gold]Dazed[/gold] shuffled into your draw pile. Afterwards, upgrade [green]{Upgrades}[/green] random cards.",
   "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.flavor": "\"A fleeting fog precedes a sharper awakening.\"",
-
   "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.title": "Charon's Loyalty Card",
   "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.description": "All Merchant prices are permanently reduced by [green]{Discount}%[/green].",
   "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.flavor": "\"Survive the Boatman's oar, and earn his finest discount.\"",
-
   "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.title": "Golden Leaf Aroma",
   "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.description": "For the next [blue]{Combats}[/blue] combats, gain [green]1[/green] Energy and draw [green]1[/green] extra card on Turn 1.",
-  "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.flavor": "Eurydice's signature salad, carrying a rare breeze through Asphodel."
+  "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.flavor": "Eurydice's signature salad, carrying a rare breeze through Asphodel.",
+  "UNDERWORLDINCURSION-KISS_OF_STYX.title": "Kiss of Styx",
+  "UNDERWORLDINCURSION-KISS_OF_STYX.description": "When you would die, prevent death and heal [green]{Heal}%[/green] of your Max HP instead (works once).",
+  "UNDERWORLDINCURSION-KISS_OF_STYX.flavor": "Defying death is second nature to the Underworld's finest.",
+  "UNDERWORLDINCURSION-SPEAR_OF_ACHILLES.title": "Spear of Achilles",
+  "UNDERWORLDINCURSION-SPEAR_OF_ACHILLES.description": "At the start of your next combat, gain +[blue]{Strength}[/blue] [gold]Strength[/gold].",
+  "UNDERWORLDINCURSION-SPEAR_OF_ACHILLES.flavor": "\"Fear is for the weak. Strike forward.\""
 }

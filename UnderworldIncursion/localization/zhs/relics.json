@@ -2,32 +2,31 @@
   "UNDERWORLDINCURSION-BOULDYS_FRIENDSHIP.title": "巨石的友谊",
   "UNDERWORLDINCURSION-BOULDYS_FRIENDSHIP.description": "在每场战斗开始时，获得[blue]{Block}[/blue]点[gold]格挡[/gold]。",
   "UNDERWORLDINCURSION-BOULDYS_FRIENDSHIP.flavor": "你相信巨石，巨石也相信你。",
-
   "UNDERWORLDINCURSION-CHAOS_PACT_FOG.title": "混沌之契：迷雾",
   "UNDERWORLDINCURSION-CHAOS_PACT_FOG.description": "接下来[blue]{Combats}[/blue]场战斗中，首回合少抽[red]1[/red]张牌。完成后，后续[blue]{RewardCount}[/blue]次卡牌奖励各多[green]1[/green]个选项。",
   "UNDERWORLDINCURSION-CHAOS_PACT_FOG.flavor": "「拨开迷雾之后，你将看见更多可能。」",
-
   "UNDERWORLDINCURSION-CHAOS_PACT_FURY.title": "混沌之契：狂战",
   "UNDERWORLDINCURSION-CHAOS_PACT_FURY.description": "接下来[blue]{Combats}[/blue]场战斗中，所有敌人开局获得[red]1[/red]点[gold]力量[/gold]。完成后，获得[green]1[/green]件随机遗物。",
   "UNDERWORLDINCURSION-CHAOS_PACT_FURY.flavor": "「越是凶猛的试炼，回报越是丰厚。」",
-
   "UNDERWORLDINCURSION-CHAOS_PACT_BLOOD.title": "混沌之契：蚀血",
   "UNDERWORLDINCURSION-CHAOS_PACT_BLOOD.description": "接下来[blue]{Combats}[/blue]场战斗中，每回合开始时失去[red]1[/red]点生命。完成后，最大生命+[green]{MaxHp}[/green]。",
   "UNDERWORLDINCURSION-CHAOS_PACT_BLOOD.flavor": "「一点微不足道的鲜血，换取更强韧的躯壳。」",
-
   "UNDERWORLDINCURSION-CHAOS_PACT_GREED.title": "混沌之契：贪婪",
   "UNDERWORLDINCURSION-CHAOS_PACT_GREED.description": "接下来[blue]{Combats}[/blue]场战斗期间，商店价格提高[red]25%[/red]。完成后，获得[gold]{Gold}[/gold]金币。",
   "UNDERWORLDINCURSION-CHAOS_PACT_GREED.flavor": "「凡人总爱追逐闪亮之物。」",
-
   "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.title": "混沌之契：昏沉",
   "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.description": "接下来[blue]{Combats}[/blue]场战斗开始时，往抽牌堆洗入[red]1[/red]张[gold]眩晕[/gold]。完成后，随机升级[green]{Upgrades}[/green]张卡牌。",
   "UNDERWORLDINCURSION-CHAOS_PACT_HAZE.flavor": "「短暂的迷惘，是为了更清晰的觉醒。」",
-
   "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.title": "卡戎的会员卡",
   "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.description": "商店中所有商品的价格永久降低[green]{Discount}%[/green]。",
   "UNDERWORLDINCURSION-CHARONS_LOYALTY_CARD.flavor": "「能从冥河船夫的桨下全身而退，你值得这份尊贵折扣。」",
-
   "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.title": "金叶余香",
   "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.description": "接下来[blue]{Combats}[/blue]场战斗中，你的第[blue]1[/blue]回合额外获得[green]1[/green]点能量并多抽[green]1[/green]张牌。",
-  "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.flavor": "欧律狄刻的招牌沙拉，带着阿斯福德罕见的清新气息。"
+  "UNDERWORLDINCURSION-GOLDEN_LEAF_AROMA.flavor": "欧律狄刻的招牌沙拉，带着阿斯福德罕见的清新气息。",
+  "UNDERWORLDINCURSION-KISS_OF_STYX.title": "冥河之吻",
+  "UNDERWORLDINCURSION-KISS_OF_STYX.description": "当你将要死亡时，阻止死亡并回复最大生命的[green]{Heal}%[/green]（仅生效一次）。",
+  "UNDERWORLDINCURSION-KISS_OF_STYX.flavor": "死里逃生，正是冥府之子的拿手好戏。",
+  "UNDERWORLDINCURSION-SPEAR_OF_ACHILLES.title": "阿喀琉斯的长矛",
+  "UNDERWORLDINCURSION-SPEAR_OF_ACHILLES.description": "在你的下一场战斗开始时，获得[blue]{Strength}[/blue]点[gold]力量[/gold]。",
+  "UNDERWORLDINCURSION-SPEAR_OF_ACHILLES.flavor": "「无畏向前，不要回头。」"
 }

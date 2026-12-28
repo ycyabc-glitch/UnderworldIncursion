@@ -5,7 +5,6 @@
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.ENTER_RIFT.description": "Lose [red]{HpLoss}[/red] HP. Choose [blue]1[/blue] of [blue]2[/blue] random [purple]Chaos Boons[/purple].",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.LEAVE.title": "Leave",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.INITIAL.options.LEAVE.description": "Nothing happens.",
-
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.description": "You leap into the primordial void. Countless eyes of stardust open in the dark as two [purple]Chaos Pacts[/purple] drift before you—each demanding [blue]3[/blue] combats under a curse before its blessing manifests.",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FOG.title": "Pact of Fog",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.FOG.description": "[red]Curse (3 combats)[/red]: Draw 1 fewer card on Turn 1.\n[green]Reward[/green]: Next 4 card rewards have +1 option.",
@@ -17,10 +16,8 @@
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.GREED.description": "[red]Curse (3 combats)[/red]: Shop prices +25%.\n[green]Reward[/green]: Gain 150 Gold.",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.HAZE.title": "Pact of Haze",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.CHOOSE_BOON.options.HAZE.description": "[red]Curse (3 combats)[/red]: Start combat with 1 Dazed in your draw pile.\n[green]Reward[/green]: Upgrade 3 random cards.",
-
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.BOON_ACCEPTED.description": "\"[purple]An intriguing choice... Travel far, little one.[/purple]\"\nThe rift folds shut behind you, leaving you once more in the Spire.",
   "UNDERWORLDINCURSION-CHAOS_GATE.pages.LEAVE.description": "\"[purple]Oh? How cautious. Perhaps another time.[/purple]\"\nThe rift dissolves into wisps of violet smoke.",
-
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.title": "Sisyphus & Bouldy",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.description": "A dust-covered yet remarkably cheerful man leans against a [gold]colossal boulder[/gold], catching his breath.\n\"Hey there, friend! Climbing this Spire looks just as tough as my hill. Don't be shy—take whatever helps! Oh, and care to say hello to Bouldy?\"",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.HEAL.title": "Accept Healing",
@@ -33,12 +30,10 @@
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.DARKNESS_LOCKED.description": "No upgradable cards in your deck.",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.BOULDY.title": "Greet Bouldy",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.INITIAL.options.BOULDY.description": "Obtain [gold]Bouldy's Friendship[/gold].",
-
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.HEAL.description": "Sisyphus hands you a warm parcel of rations. \"Take care of yourself out there, friend!\"",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.GOLD.description": "A jingling handful of Underworld obols lands in your pouch. \"No use to me here—go buy yourself something nice!\"",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.DARKNESS.description": "A gentle wisp of Underworld Darkness seeps into your card, sharpening its edge.",
   "UNDERWORLDINCURSION-SISYPHUS_AND_BOULDY.pages.BOULDY.description": "You give the boulder a friendly pat. It says nothing, yet somehow you feel... [gold]Bouldy believes in you[/gold].",
-
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.title": "Eurydice's Kitchen",
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.description": "Through the blistering heat drifts a [gold]mouthwatering aroma[/gold] and a warm, bright melody. An oak-crowned nymph joyfully stirs a bubbling cauldron.\n\"Hey! You look famished! Sit down and try one of my specialties—pick whichever you like!\"",
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.INITIAL.options.AMBROSIA_DELIGHT.title": "Ambrosia Delight",
@@ -50,7 +45,6 @@
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.AMBROSIA_DELIGHT.description": "The piping-hot stew warms you to the bone. \"Good, right? Safe travels out there, hon!\"",
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.REFRESHING_NECTAR.description": "The crisp golden fragrance refreshes your senses, making every stride feel effortless.",
   "UNDERWORLDINCURSION-EURYDICES_KITCHEN.pages.POM_PORRIDGE.description": "The tart pomegranate reduction surges with power, though a bittersweet tune lingers in your mind...",
-
   "UNDERWORLDINCURSION-CHARONS_STASH.title": "Charon's Stash",
   "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.description": "An unmanned Stygian skiff bobs quietly along a shadowy bank. A [gold]bulging sack of obols[/gold] sits right on the bow beside an oar glowing with [purple]eerie violet mist[/purple]...",
   "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.BORROW_STASH.title": "\"Borrow\" the Stash",
@@ -62,5 +56,17 @@
   "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.LEAVE.title": "Leave Politely",
   "UNDERWORLDINCURSION-CHARONS_STASH.pages.INITIAL.options.LEAVE.description": "Nothing happens.",
   "UNDERWORLDINCURSION-CHARONS_STASH.pages.PAY_FERRY.description": "You place the fare neatly on the bow. An approving rumble echoes through the fog as a burden lifts from your deck.",
-  "UNDERWORLDINCURSION-CHARONS_STASH.pages.LEAVE.description": "A wise choice. You back away quietly from the Stygian shore."
+  "UNDERWORLDINCURSION-CHARONS_STASH.pages.LEAVE.description": "A wise choice. You back away quietly from the Stygian shore.",
+  "UNDERWORLDINCURSION-PATROCLUS.title": "Patroclus",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.description": "Beside the still waters of the River Lethe sits a weary hero of old. He glances up and gestures toward three gleaming Elysian keepsakes.\n\"Take one, stranger. I have no use for them anymore.\"",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.KISS_OF_STYX.title": "Kiss of Styx",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.KISS_OF_STYX.description": "Obtain [gold]Kiss of Styx[/gold] (prevent fatal damage once and heal 30% Max HP).",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.AMBROSIA.title": "Ambrosia",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.AMBROSIA.description": "Heal to [green]full HP[/green].",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.SPEAR_OF_ACHILLES.title": "Spear of Achilles",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.INITIAL.options.SPEAR_OF_ACHILLES.description": "Choose [blue]1[/blue] of [blue]3[/blue] upgraded [gold]Rare Attacks[/gold] to add to your deck, and obtain [gold]Spear of Achilles[/gold] (+2 Strength next combat).",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.SPEAR_SELECT.prompt": "Choose 1 upgraded Rare Attack to add to your deck",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.KISS_OF_STYX.description": "\"Better to keep an extra life than nothing at all.\" Patroclus closes his eyes once more.",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.AMBROSIA.description": "Liquid gold courses through your veins, knitting every wound closed.",
+  "UNDERWORLDINCURSION-PATROCLUS.pages.SPEAR_OF_ACHILLES.description": "\"Wield its edge well in his stead...\" Fierce battle fervor surges through your arms."
 }

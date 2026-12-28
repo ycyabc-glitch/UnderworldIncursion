@@ -1,34 +1,34 @@
 {
   "UNDERWORLDINCURSION-TARTARUS_SKIRMISH_WEAK.title": "塔尔塔罗斯前哨",
   "UNDERWORLDINCURSION-TARTARUS_SKIRMISH_WEAK.loss": "{character}被一群吱吱作响的冥界骷髅头撞倒了。",
-
   "UNDERWORLDINCURSION-TARTARUS_PATROL_NORMAL.title": "塔尔塔罗斯巡逻",
   "UNDERWORLDINCURSION-TARTARUS_PATROL_NORMAL.loss": "{character}未能躲开恶魂打手的重锤。",
-
   "UNDERWORLDINCURSION-DARK_ALLEY_AMBUSH_NORMAL.title": "暗巷伏击",
   "UNDERWORLDINCURSION-DARK_ALLEY_AMBUSH_NORMAL.loss": "{character}在阴影中被恶魂刺客暗算。",
-
   "UNDERWORLDINCURSION-ARMORED_THUG_ELITE.title": "装甲恶魂打手",
   "UNDERWORLDINCURSION-ARMORED_THUG_ELITE.loss": "{character}没能击碎冥府的金色重甲。",
-
   "UNDERWORLDINCURSION-FURIES_BOSS.title": "复仇三女神",
   "UNDERWORLDINCURSION-FURIES_BOSS.loss": "{character}被复仇女神押回了冥河深处。",
-
   "UNDERWORLDINCURSION-BLOODLESS_SKIRMISH_WEAK.title": "骸骨散兵",
   "UNDERWORLDINCURSION-BLOODLESS_SKIRMISH_WEAK.loss": "{character}被阿斯福德的熔岩炸弹炸得焦头烂额。",
-
   "UNDERWORLDINCURSION-MAGMA_AMBUSH_NORMAL.title": "岩浆伏击",
   "UNDERWORLDINCURSION-MAGMA_AMBUSH_NORMAL.loss": "{character}在滚烫的岩浆浪潮中倒下了。",
-
   "UNDERWORLDINCURSION-TWIN_DRACONS_NORMAL.title": "双龙吐息",
   "UNDERWORLDINCURSION-TWIN_DRACONS_NORMAL.loss": "{character}化作了阿斯福德烈焰下的灰烬。",
-
   "UNDERWORLDINCURSION-MEGAGORGON_DUO_ELITE.title": "美杜莎与碎颅巨柱",
   "UNDERWORLDINCURSION-MEGAGORGON_DUO_ELITE.loss": "{character}在石化凝视下没能躲开从天而降的巨柱。",
-
   "UNDERWORLDINCURSION-CHARON_EVENT_ELITE.title": "冥河船夫·卡戎",
   "UNDERWORLDINCURSION-CHARON_EVENT_ELITE.loss": "{character}明白了永远不该动冥河船夫的钱袋。",
-
   "UNDERWORLDINCURSION-BONE_HYDRA_BOSS.title": "骨九头蛇·勒妮",
-  "UNDERWORLDINCURSION-BONE_HYDRA_BOSS.loss": "{character}被无穷无尽的九头蛇骸骨吞没了。"
+  "UNDERWORLDINCURSION-BONE_HYDRA_BOSS.loss": "{character}被无穷无尽的九头蛇骸骨吞没了。",
+  "UNDERWORLDINCURSION-FLAMEWHEEL_SWARM_WEAK.title": "自爆战车群",
+  "UNDERWORLDINCURSION-FLAMEWHEEL_SWARM_WEAK.loss": "{character}被嗡嗡疾驰的火焰战车炸得人仰马翻。",
+  "UNDERWORLDINCURSION-EXALTED_PHALANX_NORMAL.title": "英魂方阵",
+  "UNDERWORLDINCURSION-EXALTED_PHALANX_NORMAL.loss": "{character}没能及时击碎不断重生的极乐魂球。",
+  "UNDERWORLDINCURSION-ELYSIUM_PATROL_NORMAL.title": "极乐巡卫",
+  "UNDERWORLDINCURSION-ELYSIUM_PATROL_NORMAL.loss": "{character}倒在了极乐弓手的穿心箭雨之下。",
+  "UNDERWORLDINCURSION-ASTERIUS_ELITE.title": "阿斯忒里俄斯",
+  "UNDERWORLDINCURSION-ASTERIUS_ELITE.loss": "{character}被米诺陶洛斯的双面巨斧正面击倒。",
+  "UNDERWORLDINCURSION-THESEUS_AND_ASTERIUS_BOSS.title": "忒修斯与阿斯忒里俄斯",
+  "UNDERWORLDINCURSION-THESEUS_AND_ASTERIUS_BOSS.loss": "{character}败在了极乐世界双子冠军的联手攻势之下。"
 }
