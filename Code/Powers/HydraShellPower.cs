@@ -105,9 +105,11 @@ public sealed class HydraShellPower : UnderworldPower
         }
 
         data.Broken = true;
+        Creature owner = base.Owner;
+        string? nextMoveId = owner.Monster is BoneHydra ? BoneHydra.AfterShellStateId : null;
         Flash();
         await PowerCmd.Remove(this);
-        await CreatureCmd.Stun(base.Owner);
-        await PowerCmd.Apply<StrengthPower>(choiceContext, base.Owner, 2m, base.Owner, null);
+        await CreatureCmd.Stun(owner, nextMoveId);
+        await PowerCmd.Apply<StrengthPower>(choiceContext, owner, 2m, owner, null);
     }
 }

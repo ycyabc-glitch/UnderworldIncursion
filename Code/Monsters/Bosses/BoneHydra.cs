@@ -25,13 +25,18 @@ namespace UnderworldIncursion.Code.Monsters.Bosses;
 /// <summary>
 /// Lernie, the Bone Hydra — Act 2 (Hive) Boss.
 /// Rolls 1 of 4 main-head variants at combat start (Magma / Venom / Wave / Fury).
-/// At 66% and 33% HP, becomes invulnerable via HydraShellPower and summons 3 Hydra Heads
-/// (4 on Phase 3 Extreme Measures). Defeating all heads shatters the shell, Stuns Lernie, and grants +2 Strength.
+/// HydraRegrowthPower stops HP loss at 66% and 33% HP and raises HydraShellPower on the spot; Lernie then spends
+/// her next move summoning 3 Hydra Heads (4 on Phase 3 Extreme Measures). Defeating all heads shatters the shell, Stuns Lernie, and grants +2 Strength.
 /// </summary>
 public sealed class BoneHydra : CustomMonsterModel
 {
-    private bool _triggeredPhaseTwo;
-    private bool _triggeredPhaseThree;
+    private const int TotalWaves = 2;
+
+    // A wave is "locked" when its HP threshold is reached, and "summoned" once its Hydra Heads are on the field.
+    private int _lockedWaves;
+    private int _summonedWaves;
+    private MoveState? _summonPhaseTwoMove;
+    private MoveState? _summonPhaseThreeMove;
 
     public override string? CustomVisualPath => "bone_hydra.tscn".MonsterScenePath();
 
@@ -53,11 +58,22 @@ public sealed class BoneHydra : CustomMonsterModel
 
     private bool IsShelled => base.Creature.HasPower<HydraShellPower>();
 
-    private bool ShouldTriggerPhaseTwo =>
-        !_triggeredPhaseTwo && !IsShelled && base.Creature.CurrentHp <= (base.Creature.MaxHp * 2) / 3;
+    private int NextThresholdHp => _lockedWaves == 0
+        ? (base.Creature.MaxHp * 2) / 3
+        : base.Creature.MaxHp / 3;
 
-    private bool ShouldTriggerPhaseThree =>
-        _triggeredPhaseTwo && !_triggeredPhaseThree && !IsShelled && base.Creature.CurrentHp <= base.Creature.MaxHp / 3;
+    public const string AfterShellStateId = "AFTER_SHELL";
+
+    private bool HasReachedNextThreshold =>
+        _lockedWaves < TotalWaves && !IsShelled && base.Creature.CurrentHp <= NextThresholdHp;
+
+    public bool CanLockNextWave => base.Creature.IsAlive && HasReachedNextThreshold;
+
+    private bool ShouldSummonWave => _summonedWaves < _lockedWaves || HasReachedNextThreshold;
+
+    private bool ShouldSummonPhaseTwo => ShouldSummonWave && _summonedWaves == 0;
+
+    private bool ShouldSummonPhaseThree => ShouldSummonWave && _summonedWaves == 1;
 
     public override DamageSfxType TakeDamageSfxType => DamageSfxType.Stone;
 
@@ -65,6 +81,8 @@ public sealed class BoneHydra : CustomMonsterModel
     {
         await base.AfterAddedToRoom();
         PlayerChoiceContext ctx = new ThrowingPlayerChoiceContext();
+
+        await PowerCmd.Apply<HydraRegrowthPower>(ctx, base.Creature, TotalWaves, base.Creature, null);
 
         int variant = base.RunRng.MonsterAi.NextInt(4);
         switch (variant)
@@ -85,6 +103,63 @@ public sealed class BoneHydra : CustomMonsterModel
         }
     }
 
+    /// <summary>
+    /// Caps a single instance of HP loss so Lernie never drops below her next summon threshold.
+    /// </summary>
+    public decimal ClampHpLossToThreshold(decimal amount)
+    {
+        if (_lockedWaves >= TotalWaves)
+        {
+            return amount;
+        }
+
+        return Math.Min(amount, Math.Max(0m, base.Creature.CurrentHp - NextThresholdHp));
+    }
+
+    /// <summary>
+    /// Called by <see cref="HydraRegrowthPower"/> after Lernie takes damage.
+    /// On reaching a threshold, raises the shell immediately and switches her intent to the summon move.
+    /// If the switch is refused (e.g. she is Stunned), AFTER_SHELL still routes straight to the summon afterwards.
+    /// </summary>
+    public async Task TryLockNextWave()
+    {
+        if (!CanLockNextWave)
+        {
+            return;
+        }
+
+        _lockedWaves++;
+        await PowerCmd.Apply<HydraShellPower>(new ThrowingPlayerChoiceContext(), base.Creature, 1m, base.Creature, null);
+        await SyncRegrowthStacksAsync();
+
+        MoveState? summonMove = _lockedWaves == 1 ? _summonPhaseTwoMove : _summonPhaseThreeMove;
+        if (summonMove != null)
+        {
+            SetMoveImmediate(summonMove, forceTransition: false);
+        }
+    }
+
+    private async Task SyncRegrowthStacksAsync()
+    {
+        HydraRegrowthPower? regrowth = base.Creature.GetPower<HydraRegrowthPower>();
+        if (regrowth == null)
+        {
+            return;
+        }
+
+        int remaining = Math.Max(0, TotalWaves - _lockedWaves);
+        if (remaining <= 0)
+        {
+            await PowerCmd.Remove(regrowth);
+            return;
+        }
+
+        while (regrowth.Amount > remaining)
+        {
+            await PowerCmd.Decrement(regrowth);
+        }
+    }
+
     protected override MonsterMoveStateMachine GenerateMoveStateMachine()
     {
         MoveState headSlam = new("HEAD_SLAM", HeadSlamMove, new SingleAttackIntent(HeadSlamDamage));
@@ -92,8 +167,10 @@ public sealed class BoneHydra : CustomMonsterModel
         MoveState magmaBreath = new("MAGMA_BREATH", MagmaBreathMove, new SingleAttackIntent(MagmaBreathDamage), new StatusIntent(2));
         MoveState hydraRoar = new("HYDRA_ROAR", HydraRoarMove, new BuffIntent(), new DefendIntent());
 
-        MoveState summonPhaseTwo = new("SUMMON_HEADS", SummonPhaseTwoMove, new SummonIntent(), new BuffIntent());
-        MoveState summonPhaseThree = new("SUMMON_HEADS_FINAL", SummonPhaseThreeMove, new SummonIntent(), new BuffIntent());
+        MoveState summonPhaseTwo = new("SUMMON_HEADS", SummonPhaseTwoMove, new SummonIntent());
+        MoveState summonPhaseThree = new("SUMMON_HEADS_FINAL", SummonPhaseThreeMove, new SummonIntent());
+        _summonPhaseTwoMove = summonPhaseTwo;
+        _summonPhaseThreeMove = summonPhaseThree;
 
         AbstractIntent[] shellIntents = IsExtremeMeasuresEnabled
             ? [new SingleAttackIntent(ShellBreathDamage), new StatusIntent(1)]
@@ -104,7 +181,7 @@ public sealed class BoneHydra : CustomMonsterModel
         ConditionalBranchState afterBite = CreateBranch("AFTER_BITE", shellBreath, summonPhaseTwo, summonPhaseThree, magmaBreath);
         ConditionalBranchState afterBreath = CreateBranch("AFTER_BREATH", shellBreath, summonPhaseTwo, summonPhaseThree, hydraRoar);
         ConditionalBranchState afterRoar = CreateBranch("AFTER_ROAR", shellBreath, summonPhaseTwo, summonPhaseThree, headSlam);
-        ConditionalBranchState afterShell = CreateBranch("AFTER_SHELL", shellBreath, summonPhaseTwo, summonPhaseThree, headSlam);
+        ConditionalBranchState afterShell = CreateBranch(AfterShellStateId, shellBreath, summonPhaseTwo, summonPhaseThree, headSlam);
 
         headSlam.FollowUpState = afterSlam;
         multiBite.FollowUpState = afterBite;
@@ -131,10 +208,10 @@ public sealed class BoneHydra : CustomMonsterModel
         MoveState normalNext)
     {
         ConditionalBranchState branch = new(id);
-        branch.AddState(shellMove, () => IsShelled);
-        branch.AddState(phaseTwoMove, () => ShouldTriggerPhaseTwo);
-        branch.AddState(phaseThreeMove, () => ShouldTriggerPhaseThree);
-        branch.AddState(normalNext, () => !IsShelled && !ShouldTriggerPhaseTwo && !ShouldTriggerPhaseThree);
+        branch.AddState(phaseTwoMove, () => ShouldSummonPhaseTwo);
+        branch.AddState(phaseThreeMove, () => ShouldSummonPhaseThree);
+        branch.AddState(shellMove, () => IsShelled && !ShouldSummonWave);
+        branch.AddState(normalNext, () => !IsShelled && !ShouldSummonWave);
         return branch;
     }
 
@@ -188,22 +265,29 @@ public sealed class BoneHydra : CustomMonsterModel
 
     private async Task SummonPhaseTwoMove(IReadOnlyList<Creature> targets)
     {
-        _triggeredPhaseTwo = true;
-        await SummonHydraHeads(extraExtremeHead: false);
+        await SummonHydraHeads(wave: 1, extraExtremeHead: false);
     }
 
     private async Task SummonPhaseThreeMove(IReadOnlyList<Creature> targets)
     {
-        _triggeredPhaseThree = true;
-        await SummonHydraHeads(extraExtremeHead: IsExtremeMeasuresEnabled);
+        await SummonHydraHeads(wave: 2, extraExtremeHead: IsExtremeMeasuresEnabled);
     }
 
-    private async Task SummonHydraHeads(bool extraExtremeHead)
+    private async Task SummonHydraHeads(int wave, bool extraExtremeHead)
     {
+        _lockedWaves = wave;
+        _summonedWaves = wave;
+
         LocString line = L10NMonsterLookup($"{Id.Entry}.banter.summon");
         TalkCmd.Play(line, base.Creature, VfxColor.Red);
 
-        await PowerCmd.Apply<HydraShellPower>(new ThrowingPlayerChoiceContext(), base.Creature, 1m, base.Creature, null);
+        // Normally already raised by TryLockNextWave; covers HP changes that bypass the damage hooks.
+        if (!IsShelled)
+        {
+            await PowerCmd.Apply<HydraShellPower>(new ThrowingPlayerChoiceContext(), base.Creature, 1m, base.Creature, null);
+        }
+
+        await SyncRegrowthStacksAsync();
 
         await SpawnHead<HydraMagmaHead>();
         await SpawnHead<HydraVenomHead>();

@@ -67,17 +67,7 @@ public sealed class Theseus : CustomMonsterModel
 
     private static bool IsExtremeMeasuresEnabled => PactHelper.IsExtremeMeasuresActive();
 
-    private bool IsChariotIntact
-    {
-        get
-        {
-            if (_inChariot && base.Creature.Block <= 0)
-            {
-                _inChariot = false;
-            }
-            return _inChariot;
-        }
-    }
+    private bool IsChariotIntact => _inChariot && base.Creature.Block > 0;
 
     private bool IsOlympianCallActive
     {
@@ -113,6 +103,17 @@ public sealed class Theseus : CustomMonsterModel
         }
     }
 
+    public const string AfterChariotStateId = "AFTER_CHARIOT";
+
+    /// <summary>
+    /// Called by <see cref="UnderworldArmorPower"/> the moment the Chariot's Armor is broken.
+    /// Recorded immediately so Block gained later (Aegis Guard, Duo Charge) cannot pass for an intact Chariot.
+    /// </summary>
+    public void BreakChariot()
+    {
+        _inChariot = false;
+    }
+
     protected override MonsterMoveStateMachine GenerateMoveStateMachine()
     {
         MoveState chariotBarrage = new("CHARIOT_BARRAGE", ChariotBarrageMove, new MultiAttackIntent(ChariotBarrageDamage, 4));
@@ -128,7 +129,7 @@ public sealed class Theseus : CustomMonsterModel
         ConditionalBranchState callRouterAfterSweep = CreateCallRouter("CALL_AFTER_SWEEP", callZeus, callPoseidon, callAthena, callAphrodite);
 
         // Chariot stays active while Armor holds; once shattered, transition into normal foot combat.
-        ConditionalBranchState afterChariot = new("AFTER_CHARIOT");
+        ConditionalBranchState afterChariot = new(AfterChariotStateId);
         afterChariot.AddState(chariotBarrage, () => IsChariotIntact);
         afterChariot.AddState(spearThrow, () => !IsChariotIntact);
         chariotBarrage.FollowUpState = afterChariot;

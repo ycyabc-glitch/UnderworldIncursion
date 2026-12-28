@@ -89,6 +89,7 @@
 ### 2.4 能力、遗物与 Boss UI 图标
 
 - **能力图标**（小 `64 × 64` + 大 `256 × 256`）：
+  - `hydra_regrowth_power.png`（再生之首：断颈处萌发的新生蛇首）
   - `hydra_shell_power.png`（无敌甲壳：白骨龟甲护盾）
   - `ferrymans_toll_power.png`（渡船人之怒：冥币与紫光船桨）
   - `hydra_magma_head_power.png` / `hydra_venom_head_power.png` / `hydra_wave_head_power.png` / `hydra_fury_head_power.png`（可画 1 张九头蛇徽记底图后分别调成红/紫/蓝/橙四色！）

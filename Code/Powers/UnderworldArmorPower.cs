@@ -6,12 +6,14 @@ using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.MonsterMoves.Intents;
+using UnderworldIncursion.Code.Monsters.Bosses;
 
 namespace UnderworldIncursion.Code.Powers;
 
 /// <summary>
 /// Hades-inspired Armor: Block does not clear at the start of turn;
 /// breaking all Block immediately Stuns this enemy for 1 turn.
+/// Theseus's Chariot is the exception: it breaks only once, and this power leaves with it.
 /// </summary>
 public sealed class UnderworldArmorPower : UnderworldPower
 {
@@ -38,6 +40,15 @@ public sealed class UnderworldArmorPower : UnderworldPower
         }
 
         Flash();
-        await CreatureCmd.Stun(base.Owner);
+
+        if (target.Monster is Theseus theseus)
+        {
+            theseus.BreakChariot();
+            await PowerCmd.Remove(this);
+            await CreatureCmd.Stun(target, Theseus.AfterChariotStateId);
+            return;
+        }
+
+        await CreatureCmd.Stun(target);
     }
 }
